@@ -1,0 +1,3112 @@
+{
+  "source": "www.finevintageltd.com",
+  "book_reference": {
+    "title": "Wine: Looking Behind the Label",
+    "issue": "Issue 1: 2019"
+  },
+  "exam": "FINE VINTAGE LEVEL 2 PRACTICE EXAM QUESTIONS",
+  "sections": [
+    {
+      "section_title": "Section 1: Wine and the Consumer",
+      "chapters": [
+        {
+          "chapter_title": "Chapter 1 – Tasting and Evaluating Wine",
+          "questions": [
+            {
+              "question_number": 1,
+              "question_text": "Which of the following conditions allows for the best impression of a wine?",
+              "options": {
+                "a": "A room that has been cleaned with bleach",
+                "b": "A room that allows natural light",
+                "c": "A palate that has been freshly brushed with toothpaste",
+                "d": "A palate after a cup of coffee"
+              },
+              "correct_answer": "b",
+              "reasoning": "Natural light is essential for accurately assessing a wine's colour and clarity. Strong odours (bleach, coffee, toothpaste) overwhelm the senses and distort the tasting experience. A neutral, well-lit room is the WSET standard for wine evaluation."
+            },
+            {
+              "question_number": 2,
+              "question_text": "Which of the following is the most common colour for red wines?",
+              "options": {
+                "a": "Purple",
+                "b": "Ruby",
+                "c": "Garnet",
+                "d": "Tawny"
+              },
+              "correct_answer": "b",
+              "reasoning": "Ruby is the most common colour descriptor for red wines, representing the mid-point of the red wine colour spectrum. Purple indicates youth, garnet suggests age, and tawny indicates significant oxidative aging. Most red wines on the market fall in the ruby range."
+            },
+            {
+              "question_number": 3,
+              "question_text": "Which of the following is the most common colour for white wines?",
+              "options": {
+                "a": "Lemon",
+                "b": "Gold",
+                "c": "Amber",
+                "d": "Brown"
+              },
+              "correct_answer": "a",
+              "reasoning": "Lemon is the most common colour for white wines, representing the mid-point of the white wine colour spectrum. Gold and amber indicate either age or oak influence, while brown suggests the wine is past its prime. Most young white wines display a lemon hue."
+            },
+            {
+              "question_number": 4,
+              "question_text": "Which of the following colours best describes a red wine with some age?",
+              "options": {
+                "a": "Ruby",
+                "b": "Garnet",
+                "c": "Purple",
+                "d": "Gold"
+              },
+              "correct_answer": "b",
+              "reasoning": "As red wines age, their colour shifts from purple through ruby to garnet due to the polymerisation of anthocyanins (colour pigments). Garnet specifically indicates moderate aging. Purple is a sign of youth, and gold is a white wine descriptor."
+            },
+            {
+              "question_number": 5,
+              "question_text": "If the pigmentation of a wine reaches from the core to the rim, it should be described as:",
+              "options": {
+                "a": "Pale",
+                "b": "Medium",
+                "c": "Deep",
+                "d": "Pronounced"
+              },
+              "correct_answer": "c",
+              "reasoning": "When pigmentation extends from the core to the rim of a wine in a tilted glass, it is described as 'deep' in the WSET Systematic Approach to Tasting. 'Pale' means colour fades quickly from core to rim, while 'medium' falls between. 'Pronounced' is used for aroma intensity, not colour."
+            },
+            {
+              "question_number": 6,
+              "question_text": "Oak and malolactic conversion aromas are considered:",
+              "options": {
+                "a": "Primary Aromas",
+                "b": "Secondary Aromas",
+                "c": "Tertiary Aromas",
+                "d": "Faulted Aromas"
+              },
+              "correct_answer": "b",
+              "reasoning": "Oak and malolactic conversion aromas are classified as secondary aromas because they come from the winemaking process. Primary aromas derive from the grape variety itself, tertiary aromas develop from aging, and these are deliberate winemaking techniques rather than faults."
+            },
+            {
+              "question_number": 7,
+              "question_text": "A fortified wine such as Fino Sherry with 15% alcohol is described as having:",
+              "options": {
+                "a": "Low alcohol",
+                "b": "Medium alcohol",
+                "c": "High alcohol"
+              },
+              "correct_answer": "a",
+              "reasoning": "WSET Level 2 uses a separate alcohol scale for fortified wines: Low (15–16.5%), Medium (16.5–18.5%), High (18.5%+). At 15% ABV, Fino Sherry falls at the bottom of the fortified-wine scale and is classified as Low alcohol. The still-wine scale (Low below 11%, Medium 11–13.9%, High 14%+) does not apply to fortified wines."
+            },
+            {
+              "question_number": 8,
+              "question_text": "Which structural component is the main factor that contributes to body in a wine?",
+              "options": {
+                "a": "Sugar",
+                "b": "Acidity",
+                "c": "Tannins",
+                "d": "Alcohol"
+              },
+              "correct_answer": "d",
+              "reasoning": "Alcohol is the main structural component contributing to body in wine. Higher alcohol creates a fuller, more viscous mouthfeel. While sugar also adds body, alcohol is the primary factor. Acidity and tannins contribute to structure but affect perceived weight less than alcohol."
+            },
+            {
+              "question_number": 9,
+              "question_text": "Which factor is important for balance in wine with sugar?",
+              "options": {
+                "a": "Acidity",
+                "b": "Alcohol",
+                "c": "Flavour characteristics",
+                "d": "Tannins"
+              },
+              "correct_answer": "a",
+              "reasoning": "Acidity is the key balancing factor for residual sugar in wine. High acidity prevents sweet wines from tasting cloying and maintains freshness. This is why the best sweet wines (like Riesling) come from regions with naturally high acidity. Without sufficient acid, sweet wines taste flabby."
+            },
+            {
+              "question_number": 10,
+              "question_text": "A wine should meet how many positive criteria to qualify as acceptable?",
+              "options": {
+                "a": "One",
+                "b": "Two",
+                "c": "Three",
+                "d": "None – there are problems on all criteria"
+              },
+              "correct_answer": "a",
+              "reasoning": "According to the WSET quality assessment framework (BLIC: Balance, Length, Intensity, Complexity), a wine is rated based on how many of these four criteria it demonstrates positively. An 'acceptable' wine shows positive results on just one of these four criteria. A 'good' wine meets two, 'very good' meets three, and 'outstanding' meets all four."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 2 – Pairing Wine with Food",
+          "questions": [
+            {
+              "question_number": 11,
+              "question_text": "Which of the following is true about Sweetness in food when pairing with wine?",
+              "options": {
+                "a": "It makes a wine seem more acidic",
+                "b": "It makes a wine seem more bitter",
+                "c": "It makes a wine seem less fruity",
+                "d": "All of the above"
+              },
+              "correct_answer": "d",
+              "reasoning": "Sweetness in food has a negative impact on wine, making it seem more acidic, more bitter, and less fruity. This is why very sweet desserts are difficult to pair with wine unless the wine is sweeter than the food. All three effects listed are correct."
+            },
+            {
+              "question_number": 12,
+              "question_text": "Which of the following is true about Umami in food when pairing with wine?",
+              "options": {
+                "a": "It makes a wine seem more bitter",
+                "b": "It makes a wine seem less acidic",
+                "c": "It makes a wine seem sweeter",
+                "d": "None of the above"
+              },
+              "correct_answer": "a",
+              "reasoning": "Umami (found in aged cheeses, mushrooms, soy sauce) increases the perception of bitterness and astringency in wine while reducing fruitiness. This makes tannic red wines taste harsher. Umami-rich foods pair better with fruity, low-tannin wines or wines with some sweetness."
+            },
+            {
+              "question_number": 13,
+              "question_text": "Salt can enhance the flavour in wine.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "a",
+              "reasoning": "Salt in food is one of the few flavour components that has a positive effect on wine. It can reduce the perception of bitterness and astringency while enhancing fruitiness and body. This is why salty foods like cheese are classic wine pairings."
+            },
+            {
+              "question_number": 14,
+              "question_text": "Acidity in food can make a wine seem:",
+              "options": {
+                "a": "Drier",
+                "b": "Less acidic",
+                "c": "Less fruity",
+                "d": "More bitter"
+              },
+              "correct_answer": "b",
+              "reasoning": "Acidity in food makes wine appear softer, rounder, and less acidic by comparison. A squeeze of lemon on fish allows an acidic wine like Muscadet to seem smoother. If the food is more acidic than the wine, the wine's acidity is less noticeable."
+            },
+            {
+              "question_number": 15,
+              "question_text": "Which statement is true about flavour intensity in food and wine pairing?",
+              "options": {
+                "a": "The flavour intensity of the food should be higher than the flavour intensity of the wine",
+                "b": "The flavour intensity of the wine should be higher than the flavour intensity of the food",
+                "c": "The food and wine should have equal flavour intensities",
+                "d": "None of the above"
+              },
+              "correct_answer": "c",
+              "reasoning": "The WSET principle of matching flavour intensity states that food and wine should have equal flavour intensities for the best pairing. If one dominates, the other is overwhelmed. A delicate fish dish needs a delicate wine; a rich stew needs a bold wine."
+            },
+            {
+              "question_number": 16,
+              "question_text": "Which of the following pairings is correct?",
+              "options": {
+                "a": "Salt in food decreases Bitterness in wine",
+                "b": "Umami in food decreases Alcohol in wine",
+                "c": "Chili Heat in food decreases Bitterness in wine",
+                "d": "Sweetness in food decreases Acidity in wine"
+              },
+              "correct_answer": "a",
+              "reasoning": "Salt in food decreases the perception of bitterness and astringency in wine, while enhancing fruitiness and body. This is a positive interaction. The other options describe incorrect interactions: umami increases bitterness (not decreases alcohol), chili intensifies the burning sensation of alcohol (not decreases bitterness), and sweetness in food increases the perception of acidity and bitterness in wine."
+            },
+            {
+              "question_number": 17,
+              "question_text": "The effect of chili heat is greatest in which wine style?",
+              "options": {
+                "a": "Wines with higher alcohol",
+                "b": "Wines with lower alcohol",
+                "c": "Wines with residual sugar",
+                "d": "Wines with intense fruity characters"
+              },
+              "correct_answer": "a",
+              "reasoning": "Chili heat in food is amplified by alcohol, making high-alcohol wines taste hot and burning when paired with spicy dishes. Lower-alcohol, slightly sweet wines (like off-dry Riesling) are better matches because residual sugar and lower alcohol temper the heat sensation."
+            },
+            {
+              "question_number": 18,
+              "question_text": "A person’s sensitivities do not play an important role in matching food and wine.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "b",
+              "reasoning": "Personal sensitivities play a crucial role in food and wine pairing. People vary in their sensitivity to tannin, acidity, sweetness, and bitterness. A 'supertaster' may find a tannic wine unbearable while another person enjoys it. Pairing is partly subjective."
+            },
+            {
+              "question_number": 19,
+              "question_text": "Food has a greater impact on wine than wine has on food.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "a",
+              "reasoning": "Food generally has a greater impact on how we perceive wine than wine has on food. This is because food components (sweetness, umami, salt, acid, chili) actively alter the structural perception of wine. This is why pairing guidelines focus on the food's characteristics first."
+            },
+            {
+              "question_number": 20,
+              "question_text": "Acidity in wine makes the palate seem cloying and unrefreshing when paired with fatty/oily foods.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "b",
+              "reasoning": "This is false. Acidity in wine actually counteracts the richness of fatty and oily foods, cleansing the palate and creating a refreshing sensation. This is a classic positive pairing interaction. High-acid wines like Champagne or Sauvignon Blanc pair excellently with rich, fatty dishes."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 3 – Storage and Service of Wine",
+          "questions": [
+            {
+              "question_number": 21,
+              "question_text": "Which statement is most appropriate for storing wine?",
+              "options": {
+                "a": "Poor storage can create faulted wines",
+                "b": "Wines mature well in extremes of temperature",
+                "c": "Wines sealed with a screwcap should be stored on its side",
+                "d": "Bright light helps a wine retain its freshness"
+              },
+              "correct_answer": "a",
+              "reasoning": "Poor storage conditions (heat, light, vibration, inconsistent temperature) can indeed create faulted wines. Wines should be stored at a consistent, cool temperature away from light. Extreme temperatures and bright light degrade wine. Screwcapped wines can be stored upright since the seal doesn't depend on cork moisture."
+            },
+            {
+              "question_number": 22,
+              "question_text": "Which degree is generally accepted as 'room temperature'?",
+              "options": {
+                "a": "6°C / 46°F",
+                "b": "12°C / 50°F",
+                "c": "18°C / 64°F",
+                "d": "24°C / 75°F"
+              },
+              "correct_answer": "c",
+              "reasoning": "18°C / 64°F is generally accepted as 'room temperature' for wine service. This originates from European dining rooms before central heating. Many people serve red wines too warm; modern room temperatures of 22-24°C are actually too high and make wines taste alcoholic."
+            },
+            {
+              "question_number": 23,
+              "question_text": "Which type of wine is best served in a flute?",
+              "options": {
+                "a": "Sparkling wine",
+                "b": "Dry red wine",
+                "c": "Dry white wine",
+                "d": "Fortified sweet wine"
+              },
+              "correct_answer": "a",
+              "reasoning": "Sparkling wine is best served in a flute because its narrow shape preserves the bubbles by minimising the surface area exposed to air. The tall shape also showcases the stream of rising bubbles. Still wines benefit from wider bowls that allow aromas to develop."
+            },
+            {
+              "question_number": 24,
+              "question_text": "Which style of wine could be served at the warmest temperature range?",
+              "options": {
+                "a": "Still red wine",
+                "b": "Rosé wine",
+                "c": "Sparkling wine",
+                "d": "Sweet wine"
+              },
+              "correct_answer": "a",
+              "reasoning": "Still red wines are served at the warmest temperature range (15-18°C / 59-64°F) because warmth helps soften tannins and release complex aromas. Sparkling wines, rosés, and sweet wines are all served cooler to preserve freshness, acidity, and effervescence."
+            },
+            {
+              "question_number": 25,
+              "question_text": "Which of the following wines should be served at the coolest temperature range?",
+              "options": {
+                "a": "Beaujolais",
+                "b": "Champagne",
+                "c": "Pinot Grigio",
+                "d": "Shiraz"
+              },
+              "correct_answer": "b",
+              "reasoning": "Champagne and sparkling wines are served at the coolest temperature (6-10°C / 43-50°F) to preserve their bubbles and freshness. Pinot Grigio would be served slightly warmer (7-10°C), Beaujolais as a light red can be lightly chilled (13°C), and Shiraz is served at room temperature."
+            },
+            {
+              "question_number": 26,
+              "question_text": "An ice-bucket will efficiently chill a wine if:",
+              "options": {
+                "a": "The bucket is filled with ice only",
+                "b": "The bucket is filled with ice and a little water",
+                "c": "The bucket is filled with both parts ice and cold water",
+                "d": "The bucket is filled of mostly water and a little ice"
+              },
+              "correct_answer": "c",
+              "reasoning": "An ice-bucket works most efficiently when filled with equal parts ice and cold water. The water creates maximum surface contact with the bottle, conducting heat away faster than ice alone. Ice alone leaves air gaps; mostly water lacks enough cooling power."
+            },
+            {
+              "question_number": 27,
+              "question_text": "When opening a bottle of sparkling wine, one should always:",
+              "options": {
+                "a": "Hold the cork secure while loosening the cage",
+                "b": "Hold the bottle at an angle",
+                "c": "Turn the bottle, not the cork",
+                "d": "All of the above"
+              },
+              "correct_answer": "d",
+              "reasoning": "All three steps are essential safety procedures for opening sparkling wine: holding the cork while loosening the cage prevents an uncontrolled launch, angling the bottle directs any accidental release away from people, and turning the bottle (not the cork) gives better control over the release of pressure."
+            },
+            {
+              "question_number": 28,
+              "question_text": "When decanting an aged red wine, why should it be held near a light source?",
+              "options": {
+                "a": "It helps prevent the sediments from being agitated",
+                "b": "It helps bring the wine up to room temperature",
+                "c": "It helps with seeing when sediments collect in the neck",
+                "d": "None of the above"
+              },
+              "correct_answer": "c",
+              "reasoning": "When decanting an aged red wine, a light source (traditionally a candle) is held beneath the neck of the bottle to see when sediment begins to reach the neck. This allows you to stop pouring before sediment enters the decanter, ensuring a clear wine in the glass."
+            },
+            {
+              "question_number": 29,
+              "question_text": "Aromas of damp cardboard and muted fruit flavours is indicative of:",
+              "options": {
+                "a": "A wine that has been in contact with a cork contaminated with TCA",
+                "b": "A wine that has been unintentionally exposed to oxygen by a failed closure",
+                "c": "A wine that has been damaged by exposure to heat or sunlight",
+                "d": "A wine that has thrown sediment from prolonged aging in bottle"
+              },
+              "correct_answer": "a",
+              "reasoning": "Damp cardboard and muted fruit are the classic indicators of cork taint (TCA contamination). TCA (2,4,6-trichloroanisole) is a chemical compound that can form in natural cork. Oxidation would show nutty/sherry-like notes, heat damage shows cooked/stewed fruit, and sediment is a natural occurrence in aged wines."
+            },
+            {
+              "question_number": 30,
+              "question_text": "A blanket system:",
+              "options": {
+                "a": "Chills a wine to proper serving temperature",
+                "b": "Adds a layer of gas to protect remaining wine from oxidation",
+                "c": "Is a decanting method that efficiently allows a wine to breathe",
+                "d": "None of the above"
+              },
+              "correct_answer": "b",
+              "reasoning": "A blanket system uses an inert gas (like argon or nitrogen) to create a protective layer on top of wine remaining in an opened bottle. This prevents oxygen contact and slows oxidation. It has nothing to do with chilling, decanting, or any other wine service technique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_title": "Section 2: Factors Affecting Wine Style and Quality",
+      "chapters": [
+        {
+          "chapter_title": "Chapter 4 – Grape Growing & Labeling Terms",
+          "questions": [
+            {
+              "question_number": 31,
+              "question_text": "Which of the following pairs are found in the pulp of a grape?",
+              "options": {
+                "a": "Carbon dioxide and alcohol",
+                "b": "Colour and tannin",
+                "c": "Seeds and stems",
+                "d": "Sugar and acid"
+              },
+              "correct_answer": "d",
+              "reasoning": "The pulp of a grape contains sugar (which converts to alcohol during fermentation) and acid (which provides freshness). Colour and tannin are found mainly in the skins. Seeds contain bitter tannins. Carbon dioxide and alcohol are fermentation products, not naturally found in grapes."
+            },
+            {
+              "question_number": 32,
+              "question_text": "Most wine grapes belong to which species of vine?",
+              "options": {
+                "a": "African",
+                "b": "Asian",
+                "c": "European",
+                "d": "North American"
+              },
+              "correct_answer": "c",
+              "reasoning": "Most wine grapes belong to the European species Vitis vinifera, which includes varieties like Chardonnay, Cabernet Sauvignon, and Riesling. North American species (like Vitis labrusca) and Asian species exist but are rarely used for quality wine production."
+            },
+            {
+              "question_number": 33,
+              "question_text": "Which environmental factor generates energy in the vine to produce sugars to grow and ripen grapes?",
+              "options": {
+                "a": "Carbon dioxide",
+                "b": "Nutrients",
+                "c": "Sunlight",
+                "d": "Water"
+              },
+              "correct_answer": "c",
+              "reasoning": "Sunlight drives photosynthesis in the vine, converting carbon dioxide and water into sugars that accumulate in the grapes. Without sufficient sunlight, grapes cannot ripen properly. Water and nutrients support vine growth, but sunlight is the energy source that creates sugar."
+            },
+            {
+              "question_number": 34,
+              "question_text": "Which is the correct order for grape formation and ripening?",
+              "options": {
+                "a": "Flowering, Fruit Set, Véraison, Ripening",
+                "b": "Ripening, Véraison, Fruit Set, Flowering",
+                "c": "Fruit Set, Flowering, Ripening, Véraison",
+                "d": "Véraison, Ripening, Flowering, Fruit Set"
+              },
+              "correct_answer": "a",
+              "reasoning": "The correct order is: Flowering (blossoms appear), Fruit Set (pollinated flowers become small green berries), Véraison (colour change from green to golden/purple), Ripening (sugars increase, acids decrease). This sequence occurs during the growing season from spring through autumn."
+            },
+            {
+              "question_number": 35,
+              "question_text": "Which of the following occurs during Véraison?",
+              "options": {
+                "a": "Flowers are pollinated and turn into newly formed grapes",
+                "b": "Grapes change colour from dark green to golden or reddish-purple",
+                "c": "Grapes swell with water and sugars",
+                "d": "Grapes develop tannins and flavours"
+              },
+              "correct_answer": "b",
+              "reasoning": "Véraison marks the onset of ripening when grapes change colour from dark green to golden (white varieties) or reddish-purple (red varieties). This is a critical turning point in the growing season. Fruit set is when flowers become berries; swelling and flavour development occur during ripening after véraison."
+            },
+            {
+              "question_number": 36,
+              "question_text": "An example of a grape that performs better in a warm climate but not in a cool climate is:",
+              "options": {
+                "a": "Chardonnay",
+                "b": "Grenache",
+                "c": "Pinot Noir",
+                "d": "Sauvignon Blanc"
+              },
+              "correct_answer": "b",
+              "reasoning": "Grenache needs warm to hot conditions to fully ripen its thick skins and achieve its characteristic high sugar levels. In cool climates, Grenache struggles to ripen. Chardonnay and Pinot Noir thrive in cool climates, while Sauvignon Blanc performs best in cool to moderate climates."
+            },
+            {
+              "question_number": 37,
+              "question_text": "Warm ocean currents play a significant climatic role in:",
+              "options": {
+                "a": "California",
+                "b": "Chile",
+                "c": "Northern Europe",
+                "d": "South Africa"
+              },
+              "correct_answer": "c",
+              "reasoning": "Warm ocean currents, particularly the Gulf Stream (North Atlantic Drift), play a vital role in Northern Europe's wine regions by moderating winter temperatures and extending the growing season. Without this warm current, regions like Bordeaux and the Loire Valley would be too cold for viticulture."
+            },
+            {
+              "question_number": 38,
+              "question_text": "A wine region with an average growing season temperature of 17°C / 63°F is considered to have a:",
+              "options": {
+                "a": "Cold Climate",
+                "b": "Cool Climate",
+                "c": "Moderate Climate",
+                "d": "Warm Climate"
+              },
+              "correct_answer": "c",
+              "reasoning": "The WSET climate classification uses average growing season temperatures: cool (below 16.5°C), moderate (16.5–18.5°C), and warm (18.5–21°C). At 17°C / 63°F, this region falls squarely in the moderate climate range. This is important for predicting grape ripeness and wine style."
+            },
+            {
+              "question_number": 39,
+              "question_text": "In climates further from the equator, vineyards can maximise sunlight exposure by:",
+              "options": {
+                "a": "Planting grapes on flat, easily accessible land",
+                "b": "Planting grapes on slopes that receive ample shade",
+                "c": "Planting grapes on slopes facing rivers",
+                "d": "Planting grapes on cool soils with no stones"
+              },
+              "correct_answer": "c",
+              "reasoning": "In cooler climates far from the equator, sun-facing slopes (south-facing in the Northern Hemisphere) maximise direct sunlight exposure. Nearby rivers reflect additional sunlight onto vineyards and moderate temperature extremes. The Mosel Valley in Germany is a classic example where steep, south-facing slopes along the river maximise sunlight for Riesling."
+            },
+            {
+              "question_number": 40,
+              "question_text": "Which environmental factor best creates sunny summers and dry autumns that can extend the growing season?",
+              "options": {
+                "a": "Bodies of water",
+                "b": "Cloud cover",
+                "c": "Mountains",
+                "d": "Soils"
+              },
+              "correct_answer": "c",
+              "reasoning": "Mountains create a rain shadow effect, blocking moisture-laden clouds and producing sunny summers and dry autumns on the leeward side. This extended dry period allows grapes to ripen slowly and fully. The Vosges Mountains in Alsace and the Andes in Mendoza are classic examples."
+            },
+            {
+              "question_number": 41,
+              "question_text": "Most of the world’s vineyards are found between which degrees of latitude?",
+              "options": {
+                "a": "10 to 30",
+                "b": "20 to 40",
+                "c": "30 to 50",
+                "d": "40 to 60"
+              },
+              "correct_answer": "c",
+              "reasoning": "Most vineyards are found between 30° and 50° latitude in both hemispheres, where the climate provides suitable conditions for grape growing. Regions closer to the equator are generally too warm at low altitudes, while regions beyond 50° are generally too cool for reliable ripening."
+            },
+            {
+              "question_number": 42,
+              "question_text": "Which weather-related issue can result in wines that are too high in acidity?",
+              "options": {
+                "a": "Cooler than usual vintages",
+                "b": "Frost",
+                "c": "Hail",
+                "d": "High levels of rain"
+              },
+              "correct_answer": "a",
+              "reasoning": "Cooler than usual vintages result in grapes that retain higher acidity because lower temperatures slow the breakdown of malic and tartaric acid during ripening. The grapes may not achieve full sugar ripeness, leading to wines that are lean and sharp. Frost and hail damage crops but don't directly affect acidity levels."
+            },
+            {
+              "question_number": 43,
+              "question_text": "Which of the following is a challenge in the spring that can reduce the crop for the year?",
+              "options": {
+                "a": "Drought",
+                "b": "Frost",
+                "c": "Hail",
+                "d": "Hotter than usual temperatures"
+              },
+              "correct_answer": "b",
+              "reasoning": "Spring frost is a major threat during budbreak and flowering because tender new growth is vulnerable to freezing temperatures. A severe frost can kill buds and flowers, dramatically reducing the crop for the entire year. Drought and extreme heat are more common challenges later in the season."
+            },
+            {
+              "question_number": 44,
+              "question_text": "Which of the following would be used in high levels of moisture?",
+              "options": {
+                "a": "Fungicides",
+                "b": "Herbicides",
+                "c": "Pesticides",
+                "d": "All of the above"
+              },
+              "correct_answer": "a",
+              "reasoning": "Fungicides are used to combat fungal diseases like mildew and rot, which thrive in high-moisture conditions. Herbicides target weeds, and pesticides target insects — neither is specifically triggered by moisture. Wet, humid conditions create the ideal environment for fungal growth on vines."
+            },
+            {
+              "question_number": 45,
+              "question_text": "The challenge of lower yields is:",
+              "options": {
+                "a": "Commercial viability",
+                "b": "Diluted flavours",
+                "c": "Lower sugar levels",
+                "d": "Shriveled grapes that develop raisin-like flavours"
+              },
+              "correct_answer": "a",
+              "reasoning": "Lower yields mean fewer grapes per vine, which generally produces more concentrated, higher-quality wines but at a higher cost per bottle. The challenge is commercial viability — the producer has less wine to sell. Lower yields actually increase sugar and flavour concentration, not dilute them."
+            },
+            {
+              "question_number": 46,
+              "question_text": "An example of a pest or disease that is beneficial to grapes is:",
+              "options": {
+                "a": "Birds",
+                "b": "Pierce’s Disease",
+                "c": "Mildew",
+                "d": "Botrytis Cinerea"
+              },
+              "correct_answer": "d",
+              "reasoning": "Botrytis Cinerea, also known as noble rot, is the only beneficial pest/disease listed. Under the right conditions (misty mornings, warm dry afternoons), it concentrates sugars and adds honey-like complexity, creating world-famous sweet wines like Sauternes and Tokaji. Birds, Pierce's Disease, and mildew are harmful."
+            },
+            {
+              "question_number": 47,
+              "question_text": "Grapes harvested later in the ripening process will have:",
+              "options": {
+                "a": "Higher acidity, lower sugars",
+                "b": "Higher sugars, lower acidity",
+                "c": "Higher sugars and acidity",
+                "d": "Lower acidity and sugars"
+              },
+              "correct_answer": "b",
+              "reasoning": "During ripening, sugar levels increase while acid levels decrease. Later harvesting allows more time for this process, resulting in riper grapes with higher sugar (and thus higher potential alcohol) and lower acidity. This is the fundamental trade-off winemakers manage at harvest time."
+            },
+            {
+              "question_number": 48,
+              "question_text": "Vendanges tardives indicates a wine made from:",
+              "options": {
+                "a": "Grapes that have been picked later in the harvest season",
+                "b": "Grapes that have been affected by botrytis",
+                "c": "Grapes that have been left to freeze on the vine",
+                "d": "Grapes that have been harvested from old vines"
+              },
+              "correct_answer": "a",
+              "reasoning": "Vendanges tardives is French for 'late harvest,' used in Alsace for wines made from grapes picked later in the season with higher sugar levels. While some VT grapes may be affected by botrytis, this is not a requirement — botrytis-affected wines are classified separately as Sélection de Grains Nobles (SGN). Frozen grapes make Eiswein."
+            },
+            {
+              "question_number": 49,
+              "question_text": "An example of a PDO-level wine in Europe is:",
+              "options": {
+                "a": "Indicazione Geografica Tipica",
+                "b": "Qualitätswein",
+                "c": "Vin de Pays",
+                "d": "Vino de la Tierra"
+              },
+              "correct_answer": "b",
+              "reasoning": "Qualitätswein is a PDO-level (Protected Designation of Origin) wine in Germany. The other options — IGT (Italy), Vin de Pays (France), and Vino de la Tierra (Spain) — are all PGI-level (Protected Geographical Indication) wines, which have less strict regulations than PDO wines."
+            },
+            {
+              "question_number": 50,
+              "question_text": "The acronym AOC refers to a PDO-wine from which country?",
+              "options": {
+                "a": "France",
+                "b": "Germany",
+                "c": "Italy",
+                "d": "Spain"
+              },
+              "correct_answer": "a",
+              "reasoning": "AOC stands for Appellation d'Origine Contrôlée, the French PDO classification system. Germany uses Qualitätswein and Prädikatswein, Italy uses DOC and DOCG, and Spain uses DO and DOCa. Each country has its own terminology for its quality wine classification system."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 5 – Winemaking",
+          "questions": [
+            {
+              "question_number": 51,
+              "question_text": "Which process maximizes extraction of liquid from grapes?",
+              "options": {
+                "a": "Crushing",
+                "b": "Pressing",
+                "c": "Fermentation",
+                "d": "Maceration"
+              },
+              "correct_answer": "b",
+              "reasoning": "Pressing maximises the extraction of juice from grapes by applying physical pressure. Crushing breaks the skins to release free-run juice but doesn't extract as much. Fermentation converts sugar to alcohol, and maceration extracts colour and tannin from skins during contact with juice."
+            },
+            {
+              "question_number": 52,
+              "question_text": "Which combination of factors would most likely increase the cost of a wine?",
+              "options": {
+                "a": "Steep vineyard, new French oak barrels, natural cork",
+                "b": "Machine-harvest, used American barrels, screwcap",
+                "c": "Hand-harvest, stainless steel, synthetic cork",
+                "d": "High-yield, oak staves, cardboard box"
+              },
+              "correct_answer": "a",
+              "reasoning": "Steep vineyards require expensive hand-harvesting, new French oak barrels are the most costly maturation vessel, and natural cork is more expensive than alternative closures. This combination represents the highest-cost winemaking approach. Machine harvesting, used barrels, and screwcaps are all cost-saving measures."
+            },
+            {
+              "question_number": 53,
+              "question_text": "Which is the correct typical order for red winemaking?",
+              "options": {
+                "a": "Pressing, Draining, Fermentation, Maturation",
+                "b": "Fermentation, Draining, Pressing, Maturation",
+                "c": "Draining, Maturation, Pressing, Fermentation",
+                "d": "Maturation, Fermentation, Draining, Pressing"
+              },
+              "correct_answer": "b",
+              "reasoning": "In red winemaking, fermentation occurs with the skins (for colour and tannin extraction), then the free-run wine is drained off, the remaining skins are pressed for additional wine, and finally the wine undergoes maturation. The key difference from white winemaking is that fermentation happens before pressing."
+            },
+            {
+              "question_number": 54,
+              "question_text": "Which process uses a plunger to extract colour and tannin for red winemaking?",
+              "options": {
+                "a": "Blending",
+                "b": "Short maceration",
+                "c": "Pumping over",
+                "d": "Punching down"
+              },
+              "correct_answer": "d",
+              "reasoning": "Punching down (pigeage) uses a physical plunger or paddle to push the floating cap of skins back into the fermenting juice, extracting colour and tannin. Pumping over (remontage) achieves similar results by pumping juice over the cap. Short maceration limits extraction for lighter styles."
+            },
+            {
+              "question_number": 55,
+              "question_text": "Which is the correct order for dry white winemaking?",
+              "options": {
+                "a": "Crushing, Pressing, Fermentation, Maturation",
+                "b": "Fermentation, Maturation, Crushing, Pressing",
+                "c": "Maturation, Crushing, Pressing, Fermentation",
+                "d": "Pressing, Fermentation, Crushing, Maturation"
+              },
+              "correct_answer": "a",
+              "reasoning": "In dry white winemaking, grapes are crushed to release juice, then pressed to separate juice from skins (minimising skin contact), fermented at cool temperatures to preserve fresh fruit aromas, and finally matured briefly before bottling. The key is pressing before fermentation, unlike red winemaking."
+            },
+            {
+              "question_number": 56,
+              "question_text": "Short maceration followed by fermentation temperatures of 12°C – 22°C (54°F - 72°F) best describes:",
+              "options": {
+                "a": "White winemaking",
+                "b": "Rosé winemaking",
+                "c": "Red winemaking",
+                "d": "Sweet winemaking"
+              },
+              "correct_answer": "b",
+              "reasoning": "Rosé winemaking involves short maceration (brief skin contact to extract light pink colour), followed by fermentation at cool temperatures (12–22°C), similar to white winemaking. The key distinguishing feature from white winemaking is the short maceration step to extract colour. Red winemaking uses warmer fermentation temperatures (20–32°C) with prolonged skin contact."
+            },
+            {
+              "question_number": 57,
+              "question_text": "In cool vintages:",
+              "options": {
+                "a": "Acid may be added to the grape juice before fermentation",
+                "b": "Acid may be added to the finished wine after fermentation",
+                "c": "Sugar may be added to the grape juice before fermentation",
+                "d": "Sugar may be added to the finished wine after fermentation"
+              },
+              "correct_answer": "c",
+              "reasoning": "In cool vintages, grapes may not achieve sufficient sugar for adequate alcohol levels. Chaptalization (adding sugar to grape juice before fermentation) compensates for this. The sugar is converted to alcohol, not retained as sweetness. In warm vintages, acid may need to be added instead. Sugar cannot be added after fermentation in quality wine regions."
+            },
+            {
+              "question_number": 58,
+              "question_text": "Which of the following would result in the least cost when adding oak flavours to a wine?",
+              "options": {
+                "a": "Oak staves",
+                "b": "New French oak",
+                "c": "Previously used barrels",
+                "d": "Barrel fermentation"
+              },
+              "correct_answer": "a",
+              "reasoning": "Oak staves (or chips) are the least expensive way to add oak flavour because they are small pieces of oak immersed directly in wine stored in neutral vessels. New French oak barrels are the most expensive, followed by barrel fermentation. Previously used barrels impart less flavour but still cost more than staves."
+            },
+            {
+              "question_number": 59,
+              "question_text": "Which vessel would lead to maturation with oxygen?",
+              "options": {
+                "a": "Old oak vats",
+                "b": "Bottles",
+                "c": "Cement tanks",
+                "d": "Stainless steel tanks"
+              },
+              "correct_answer": "a",
+              "reasoning": "Old oak vats are slightly porous, allowing small amounts of oxygen to interact with the wine during maturation. This oxidative aging develops complex tertiary aromas like nuts, dried fruit, and toffee. Stainless steel tanks, cement tanks, and sealed bottles are essentially air-tight, preventing oxidative maturation."
+            },
+            {
+              "question_number": 60,
+              "question_text": "After which step of the winemaking process is the wine unlikely to improve?",
+              "options": {
+                "a": "Pressing",
+                "b": "Fermentation",
+                "c": "Maturation",
+                "d": "Packaging"
+              },
+              "correct_answer": "d",
+              "reasoning": "Once wine is packaged, the winemaker has no further control over its development. The vast majority of wines are made to be consumed soon after packaging and will not improve. While some fine wines can benefit from bottle aging, packaging represents the final step after which no further winemaking intervention can occur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_title": "Section 3 – Grape Varieties & Still Wines",
+      "chapters": [
+        {
+          "chapter_title": "Chapter 6 – Pinot Noir",
+          "questions": [
+            {
+              "question_number": 61,
+              "question_text": "Which of the following statements about Pinot Noir is true?",
+              "options": {
+                "a": "Pinot Noir is widely planted as it adapts easily to a variety of climatic conditions",
+                "b": "Pinot Noir can be enjoyed when it is young",
+                "c": "Pinot Noir produces full-body wines with strong tannins",
+                "d": "Pinot Noir can withstand intense flavours from new oak"
+              },
+              "correct_answer": "b",
+              "reasoning": "Pinot Noir can be enjoyed young due to its naturally light tannins and fresh fruit character. It is actually quite finicky about climate (not adaptable), produces light to medium-bodied wines (not full-bodied), and its delicate flavours are easily overwhelmed by new oak. Its thin skins make it sensitive to growing conditions."
+            },
+            {
+              "question_number": 62,
+              "question_text": "If a climate or vintage is too warm, the flavours of Pinot Noir will:",
+              "options": {
+                "a": "Be well-suited for several years aging in bottle",
+                "b": "Show unattractive flavours of cooked fruit",
+                "c": "Show subtle flavours of clove and smoke",
+                "d": "Struggle to ripen"
+              },
+              "correct_answer": "b",
+              "reasoning": "Pinot Noir's delicate flavours are easily overwhelmed by excessive heat, producing unattractive cooked or jammy fruit characters. This grape needs a cool to moderate climate to develop its signature elegance — red cherry, strawberry, and earthy complexity. Too warm, and it loses its finesse."
+            },
+            {
+              "question_number": 63,
+              "question_text": "Which labelling term would be the highest-quality from the best vineyards in Burgundy?",
+              "options": {
+                "a": "Cru",
+                "b": "Grand Cru",
+                "c": "Premier Cru",
+                "d": "Villages"
+              },
+              "correct_answer": "b",
+              "reasoning": "Grand Cru is the highest quality designation in Burgundy's classification system, reserved for the very best individual vineyard sites. Premier Cru is the next level down. 'Villages' refers to village-level AOCs, and 'Cru' alone is not a specific Burgundy classification term."
+            },
+            {
+              "question_number": 64,
+              "question_text": "Which of the following is not a village AOC in Burgundy?",
+              "options": {
+                "a": "Beaune",
+                "b": "Gevrey-Chambertin",
+                "c": "Nuits-Saint-Georges",
+                "d": "Pomerol"
+              },
+              "correct_answer": "d",
+              "reasoning": "Pomerol is a Right Bank Bordeaux AOC, not a Burgundy village. It is famous for Merlot-based wines. Beaune, Gevrey-Chambertin, and Nuits-Saint-Georges are all important village AOCs in Burgundy's Côte d'Or, known for their Pinot Noir wines."
+            },
+            {
+              "question_number": 65,
+              "question_text": "Good examples of Pinot Noir in California are generally not found in:",
+              "options": {
+                "a": "Carneros",
+                "b": "Santa Barbara",
+                "c": "Sonoma",
+                "d": "Napa"
+              },
+              "correct_answer": "d",
+              "reasoning": "Napa is generally too warm for Pinot Noir, which needs cool conditions to preserve its delicate character. Carneros (at the cool southern end of Napa/Sonoma), Santa Barbara (cooled by ocean influence), and Sonoma (especially the cooler Russian River Valley) all provide suitable cool-climate conditions."
+            },
+            {
+              "question_number": 66,
+              "question_text": "A cool region of Australia that produces quality Pinot Noir is:",
+              "options": {
+                "a": "Barossa Valley",
+                "b": "Hunter Valley",
+                "c": "Clare Valley",
+                "d": "Yarra Valley"
+              },
+              "correct_answer": "d",
+              "reasoning": "Yarra Valley in Victoria is one of Australia's premier cool-climate regions for Pinot Noir. Barossa Valley and Clare Valley are warm regions better suited to Shiraz and Riesling respectively. Hunter Valley is too warm and humid for quality Pinot Noir."
+            },
+            {
+              "question_number": 67,
+              "question_text": "Which region of New Zealand is not famous for its Pinot Noir?",
+              "options": {
+                "a": "Central Otago",
+                "b": "Hawke’s Bay",
+                "c": "Marlborough",
+                "d": "Martinborough"
+              },
+              "correct_answer": "b",
+              "reasoning": "Hawke's Bay in New Zealand's North Island is known primarily for Bordeaux-style reds (Cabernet Sauvignon, Merlot) and Chardonnay, not Pinot Noir. Central Otago, Marlborough, and Martinborough are all celebrated New Zealand regions for Pinot Noir, offering the cool conditions this grape requires."
+            },
+            {
+              "question_number": 68,
+              "question_text": "Which Chilean region produces very good Pinot Noir?",
+              "options": {
+                "a": "Casablanca Valley",
+                "b": "Central Valley",
+                "c": "Colchagua",
+                "d": "Maipo"
+              },
+              "correct_answer": "a",
+              "reasoning": "Casablanca Valley in Chile is a cool, coastal region well-suited to Pinot Noir. Its proximity to the Pacific Ocean provides the cool temperatures this delicate grape needs. Central Valley, Colchagua, and Maipo are warmer regions better known for Cabernet Sauvignon and other Bordeaux varieties."
+            },
+            {
+              "question_number": 69,
+              "question_text": "Which region is well known for producing high quality Pinot Noir in South Africa?",
+              "options": {
+                "a": "Mornington Peninsula",
+                "b": "Oregon",
+                "c": "Stellenbosch",
+                "d": "Walker Bay"
+              },
+              "correct_answer": "d",
+              "reasoning": "Walker Bay in South Africa, particularly the Hemel-en-Aarde Valley, is renowned for producing high-quality Pinot Noir thanks to its cool maritime climate. Mornington Peninsula is in Australia, Oregon is in the USA, and while Stellenbosch makes good Pinot Noir, Walker Bay is more celebrated for it."
+            },
+            {
+              "question_number": 70,
+              "question_text": "Blending Pinot Noir with other grapes is common practice in:",
+              "options": {
+                "a": "Burgundy",
+                "b": "Beaujolais",
+                "c": "Champagne",
+                "d": "Hermitage"
+              },
+              "correct_answer": "c",
+              "reasoning": "Pinot Noir is commonly blended with Chardonnay and Pinot Meunier in Champagne production. In Burgundy, Pinot Noir is almost always a single-variety wine. Beaujolais uses Gamay, and Hermitage uses Syrah. Champagne is the major exception where Pinot Noir is a key blend component."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_title": "Section 3 – Grape Varieties & Still Wines",
+      "chapters": [
+        {
+          "chapter_title": "Chapter 7 – Zinfandel/Primitivo",
+          "questions": [
+            {
+              "question_number": 71,
+              "question_text": "What type of climate is best suited for Zinfandel/Primitivo?",
+              "options": {
+                "a": "Cool Climate",
+                "b": "Moderate Climate",
+                "c": "Warm Climate",
+                "d": "All of the above"
+              },
+              "correct_answer": "c",
+              "reasoning": "Zinfandel/Primitivo needs a warm climate to fully ripen its thick skins and develop its characteristic bold, jammy fruit flavours and high alcohol. In cool climates, it struggles to ripen evenly due to its tendency for uneven bunch ripening (some berries raisin while others remain unripe)."
+            },
+            {
+              "question_number": 72,
+              "question_text": "Which of the following best describes White Zinfandel?",
+              "options": {
+                "a": "A full-bodied dry red wine",
+                "b": "An off-dry to sweet rosé wine",
+                "c": "A dry sparkling wine",
+                "d": "A fortified dessert wine"
+              },
+              "correct_answer": "b",
+              "reasoning": "White Zinfandel is an off-dry to sweet rosé wine made from Zinfandel grapes with minimal skin contact. It was popularised in California in the 1970s and became hugely commercially successful. Despite its name, it is pink (not white) and sweet (not dry)."
+            },
+            {
+              "question_number": 73,
+              "question_text": "Zinfandel grapes can often raisin on the vine.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "a",
+              "reasoning": "Zinfandel is prone to uneven ripening within the same bunch, causing some berries to raisin (dry and shrivel) on the vine while others are still ripening. This raisining concentrates sugars and can lead to wines with very high alcohol levels (often 15%+ ABV)."
+            },
+            {
+              "question_number": 74,
+              "question_text": "Which best describes a red Zinfandel?",
+              "options": {
+                "a": "Blackberry flavours, high alcohol, full body",
+                "b": "Pineapple flavours, medium alcohol, medium body",
+                "c": "Raspberry flavours, low alcohol, light body",
+                "d": "Red plum flavours, high alcohol, medium body"
+              },
+              "correct_answer": "a",
+              "reasoning": "Red Zinfandel is characteristically a full-bodied wine with blackberry and other dark fruit flavours, high alcohol (often 14-16%), and full body. Its warm-climate origin and tendency to raisin on the vine contribute to these bold, concentrated characteristics."
+            },
+            {
+              "question_number": 75,
+              "question_text": "Which Italian region is the source of wines made from Primitivo?",
+              "options": {
+                "a": "Piemonte",
+                "b": "Puglia",
+                "c": "Tuscany",
+                "d": "Veneto"
+              },
+              "correct_answer": "b",
+              "reasoning": "Puglia in southern Italy is the primary region for Primitivo, which is genetically identical to Zinfandel. The warm, dry climate of this heel-of-Italy region suits the grape well. Piemonte is known for Nebbiolo and Barbera, Tuscany for Sangiovese, and Veneto for Corvina."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 8 – Riesling",
+          "questions": [
+            {
+              "question_number": 76,
+              "question_text": "Just-ripe Riesling produces flavours of:",
+              "options": {
+                "a": "Apple, lime, and lemon",
+                "b": "Apricot, mango, and raisins",
+                "c": "Asparagus, green bell pepper, and gooseberry",
+                "d": "Vanilla, coconut, and hazelnut"
+              },
+              "correct_answer": "a",
+              "reasoning": "Just-ripe Riesling from cool climates produces citrus-driven flavours of apple, lime, and lemon. As ripeness increases, flavours shift to stone fruits and tropical notes. Asparagus and green bell pepper are Sauvignon Blanc descriptors, while vanilla and coconut indicate oak aging, which Riesling rarely sees."
+            },
+            {
+              "question_number": 77,
+              "question_text": "Naturally high acidity in Riesling means:",
+              "options": {
+                "a": "It is suitable for late-harvesting when conditions are right",
+                "b": "It should be consumed young and does not have potential to develop further",
+                "c": "Oak aging is often used to contribute to balance and complexity",
+                "d": "None of the above"
+              },
+              "correct_answer": "a",
+              "reasoning": "Riesling's naturally high acidity makes it ideal for late-harvesting because the acid balances the concentrated sugars, preventing wines from tasting cloying. This high acidity also gives Riesling excellent aging potential — great Rieslings can develop for decades. Oak aging is almost never used with Riesling, as it would mask the grape's pure expression."
+            },
+            {
+              "question_number": 78,
+              "question_text": "Which of the following terms describes a sterile grape juice that can be added to sweeten some Rieslings?",
+              "options": {
+                "a": "Prädikatswein",
+                "b": "Qualitätswein",
+                "c": "Süssreserve",
+                "d": "Spätlese"
+              },
+              "correct_answer": "c",
+              "reasoning": "Süssreserve is sterile, unfermented grape juice added to finished German wines to adjust sweetness levels. It is commonly used in Qualitätswein-level Rieslings. Prädikatswein is a quality classification, Qualitätswein is a wine category, and Spätlese is a ripeness level within the Prädikat system."
+            },
+            {
+              "question_number": 79,
+              "question_text": "What is the determining factor for each of the German Prädikatswein levels?",
+              "options": {
+                "a": "Vineyard site",
+                "b": "Vintage",
+                "c": "Sugar levels",
+                "d": "Price"
+              },
+              "correct_answer": "c",
+              "reasoning": "German Prädikatswein levels are determined by the sugar content (ripeness) of the grapes at harvest, measured in degrees Oechsle. This is a measure of grape must weight, not vineyard site, vintage year, or final wine price. Higher Prädikat levels require riper (sweeter) grapes."
+            },
+            {
+              "question_number": 80,
+              "question_text": "In order of least ripe to most ripe, which of the following is correct?",
+              "options": {
+                "a": "Kabinett, Spätlese, Auslese, Beerenauslese",
+                "b": "Beerenauslese, Auslese, Spätlese, Kabinett",
+                "c": "Auslese, Beerenauslese, Spätlese, Kabinett",
+                "d": "Spätlese, Kabinett, Auslese, Beerenauslese"
+              },
+              "correct_answer": "a",
+              "reasoning": "The Prädikatswein levels in ascending order of grape ripeness are: Kabinett (lightest), Spätlese (late harvest), Auslese (selected harvest), Beerenauslese (selected berry harvest), Trockenbeerenauslese (selected dried berry harvest), and Eiswein (ice wine). Each level requires a higher minimum sugar content at harvest."
+            },
+            {
+              "question_number": 81,
+              "question_text": "Which Prädikatswein translates to English as “late harvest?”",
+              "options": {
+                "a": "Auslese",
+                "b": "Eiswein",
+                "c": "Halbtrocken",
+                "d": "Spätlese"
+              },
+              "correct_answer": "d",
+              "reasoning": "Spätlese literally translates to 'late harvest' in German, indicating grapes picked later in the season with higher sugar levels than Kabinett. Auslese means 'selected harvest,' Eiswein means 'ice wine,' and Halbtrocken means 'half-dry' (a sweetness descriptor, not a Prädikat level)."
+            },
+            {
+              "question_number": 82,
+              "question_text": "Which region typically has lighter-bodied Rieslings that have medium-sweetness?",
+              "options": {
+                "a": "Mosel",
+                "b": "Rheingau",
+                "c": "Pfalz",
+                "d": "Eden Valley"
+              },
+              "correct_answer": "a",
+              "reasoning": "The Mosel region, with its steep slate slopes and cool climate, typically produces lighter-bodied Rieslings that often retain medium sweetness balanced by vibrant acidity. Rheingau and Pfalz tend to produce fuller-bodied, often drier styles. Eden Valley in Australia makes dry, citrusy Rieslings."
+            },
+            {
+              "question_number": 83,
+              "question_text": "Which term refers to a Riesling that is made from selected dried berries?",
+              "options": {
+                "a": "Halbtrocken",
+                "b": "Kabinett",
+                "c": "Landwein",
+                "d": "Trockenbeerenauslese"
+              },
+              "correct_answer": "d",
+              "reasoning": "Trockenbeerenauslese (TBA) literally means 'selected dried berry harvest.' These extremely rare, sweet wines are made from individually selected berries that have been shrivelled by noble rot (Botrytis cinerea). They represent the highest Prädikat level and are among the most expensive wines in the world."
+            },
+            {
+              "question_number": 84,
+              "question_text": "Which pair of regions produces Australia’s signature Rieslings?",
+              "options": {
+                "a": "Clare Valley and Eden Valley",
+                "b": "Barossa Valley and McLaren Vale",
+                "c": "Yarra Valley and Hunter Valley",
+                "d": "Mornington Peninsula and Margaret River"
+              },
+              "correct_answer": "a",
+              "reasoning": "Clare Valley and Eden Valley in South Australia produce Australia's most distinctive Rieslings — typically bone-dry with lime juice acidity and the ability to age for many years. Barossa and McLaren Vale are known for Shiraz, Yarra Valley for Pinot Noir and Chardonnay."
+            },
+            {
+              "question_number": 85,
+              "question_text": "The Vosges Mountains allow Riesling to ripen slowly and gradually in which French region?",
+              "options": {
+                "a": "Alsace",
+                "b": "Burgundy",
+                "c": "Loire Valley",
+                "d": "Rhône Valley"
+              },
+              "correct_answer": "a",
+              "reasoning": "The Vosges Mountains protect Alsace from Atlantic rain, creating a dry, sunny microclimate that allows Riesling to ripen slowly and develop intense flavours while retaining acidity. Alsace is one of the driest wine regions in France thanks to this rain shadow effect."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 9 – Chenin Blanc, Sémillon/Semillon, & Furmint",
+          "questions": [
+            {
+              "question_number": 86,
+              "question_text": "Chenin Blanc, Sémillon, and Furmint are often used to produce high-quality:",
+              "options": {
+                "a": "Sparkling wines made using the traditional method",
+                "b": "Red wines that are often matured in oak",
+                "c": "Sweet wines made from noble rot",
+                "d": "Wines that are fortified after fermentation"
+              },
+              "correct_answer": "c",
+              "reasoning": "Chenin Blanc, Sémillon, and Furmint are all grape varieties susceptible to noble rot (Botrytis cinerea) and have naturally high acidity that balances the intense sweetness of botrytis-affected wines. Famous examples include Vouvray moelleux (Chenin Blanc), Sauternes (Sémillon), and Tokaji Aszú (Furmint)."
+            },
+            {
+              "question_number": 87,
+              "question_text": "The grape variety used to make a Vouvray is:",
+              "options": {
+                "a": "Chenin Blanc",
+                "b": "Furmint",
+                "c": "Sémillon",
+                "d": "All of the above"
+              },
+              "correct_answer": "a",
+              "reasoning": "Vouvray AOC in the Loire Valley is made exclusively from Chenin Blanc. This versatile grape produces dry, off-dry, sweet, and sparkling wines in the region. Furmint is associated with Tokaj in Hungary, and Sémillon with Bordeaux."
+            },
+            {
+              "question_number": 88,
+              "question_text": "The style of wine from Vouvray AOC is:",
+              "options": {
+                "a": "Dry to off-dry",
+                "b": "Medium to Sweet",
+                "c": "Sparkling",
+                "d": "All of the above"
+              },
+              "correct_answer": "d",
+              "reasoning": "Vouvray AOC is remarkably versatile, producing wines in all styles: dry (sec), off-dry (demi-sec), sweet (moelleux), and sparkling (pétillant and mousseux). This versatility comes from Chenin Blanc's ability to retain high acidity across all ripeness levels."
+            },
+            {
+              "question_number": 89,
+              "question_text": "Sauvignon Blanc is typically blended with:",
+              "options": {
+                "a": "Chenin Blanc",
+                "b": "Sémillon/Semillon",
+                "c": "Furmint",
+                "d": "None of the above"
+              },
+              "correct_answer": "b",
+              "reasoning": "Sémillon/Semillon is the classic blending partner for Sauvignon Blanc, particularly in Bordeaux. Sémillon adds body, weight, and waxy texture to the blend, while Sauvignon Blanc contributes aromatic intensity and acidity. This pairing produces both dry whites (Graves) and sweet wines (Sauternes)."
+            },
+            {
+              "question_number": 90,
+              "question_text": "Which term is an indication of sweetness in a wine from Tokaj?",
+              "options": {
+                "a": "Beerenauslese",
+                "b": "Classico",
+                "c": "Puttonyos",
+                "d": "Reserva"
+              },
+              "correct_answer": "c",
+              "reasoning": "Puttonyos is the traditional Hungarian term used to indicate the sweetness level of Tokaji Aszú wines. The term derives from the baskets (puttonys) historically used to measure botrytis-affected grapes. Beerenauslese is a German Prädikat level, Classico is an Italian quality term, and Reserva is a Spanish/Portuguese aging designation."
+            },
+            {
+              "question_number": 91,
+              "question_text": "South Africa’s most widely planted white grape variety is:",
+              "options": {
+                "a": "Chenin Blanc",
+                "b": "Furmint",
+                "c": "Semillon",
+                "d": "None of the above"
+              },
+              "correct_answer": "a",
+              "reasoning": "Chenin Blanc (locally called Steen) is South Africa's most widely planted white grape variety. It is used for everything from simple everyday wines to premium barrel-fermented examples. Furmint is associated with Hungary, and Semillon, while grown in South Africa, is far less prevalent."
+            },
+            {
+              "question_number": 92,
+              "question_text": "Which region is not known for its botrytis-affected sweet wines?",
+              "options": {
+                "a": "Hunter Valley",
+                "b": "Sauternes AOC",
+                "c": "Tokaj",
+                "d": "Vouvray AOC"
+              },
+              "correct_answer": "a",
+              "reasoning": "Hunter Valley in New South Wales, Australia, is known for dry Semillon, not botrytis-affected sweet wines. Sauternes (Bordeaux), Tokaj (Hungary), and Vouvray (Loire Valley) are all famous for their sweet wines made from botrytis-affected grapes."
+            },
+            {
+              "question_number": 93,
+              "question_text": "A Tokaji wine made from Furmint can be dry.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "a",
+              "reasoning": "While Tokaji is most famous for its sweet Aszú wines, dry Furmint wines are also produced in the Tokaj region and are increasingly popular. These dry wines showcase Furmint's natural high acidity and mineral character without the influence of noble rot."
+            },
+            {
+              "question_number": 94,
+              "question_text": "Sauternes wines are based on which variety?",
+              "options": {
+                "a": "Chenin Blanc",
+                "b": "Furmint",
+                "c": "Riesling",
+                "d": "Sémillon"
+              },
+              "correct_answer": "d",
+              "reasoning": "Sauternes AOC in Bordeaux is based on Sémillon, which is particularly susceptible to noble rot due to its thin skin. Sauvignon Blanc and Muscadelle may also be included in the blend. Sémillon's waxy texture and richness make it ideal for the region's luscious sweet wines."
+            },
+            {
+              "question_number": 95,
+              "question_text": "Which best describes a Semillon from the Hunter Valley?",
+              "options": {
+                "a": "Dry Full Oak-matured",
+                "b": "Dry Light Unoaked",
+                "c": "Sweet Full Oak-matured",
+                "d": "Sweet Medium Unoaked"
+              },
+              "correct_answer": "b",
+              "reasoning": "Hunter Valley Semillon is uniquely Australian — harvested early to produce a bone-dry, light-bodied, unoaked wine with high acidity and low alcohol (around 10-11%). These wines are deceptively age-worthy, developing rich toast and honey notes over decades despite their lean, austere youth."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 10 - Chardonnay",
+          "questions": [
+            {
+              "question_number": 96,
+              "question_text": "Which of the following statements about Chardonnay is false?",
+              "options": {
+                "a": "Chardonnay is always oaked",
+                "b": "Chardonnay is the grape of Chablis",
+                "c": "Chardonnay is grown in a range of climates",
+                "d": "Chardonnay can show a range of primary fruit characters"
+              },
+              "correct_answer": "a",
+              "reasoning": "The statement that 'Chardonnay is always oaked' is false. Many Chardonnays, particularly from Chablis and cooler regions, are deliberately made without any oak influence to showcase the grape's pure fruit and mineral character. Chardonnay is one of the most versatile white grapes, adapting to both oaked and unoaked styles."
+            },
+            {
+              "question_number": 97,
+              "question_text": "Which best describes a typical warm-climate Chardonnay?",
+              "options": {
+                "a": "High Acidity, Light to medium body, Apple and lemon characters",
+                "b": "Medium Acidity, Full body, Pineapple and banana characters",
+                "c": "Low Acidity, Medium body, Raspberry and Plum characters",
+                "d": "Medium to High Acidity, Medium to full body, Peach and Melon characters"
+              },
+              "correct_answer": "b",
+              "reasoning": "Warm-climate Chardonnay is characterised by medium acidity, full body, and tropical fruit flavours like pineapple and banana. Warmer temperatures produce riper fruit with lower acidity and richer body. Cool-climate Chardonnay shows apple and citrus (option a), while option d describes a moderate climate."
+            },
+            {
+              "question_number": 98,
+              "question_text": "Which winemaking practice contributes flavours of butter and cream to a Chardonnay?",
+              "options": {
+                "a": "Malolactic conversion",
+                "b": "Lees stirring",
+                "c": "Oak barrel maturation",
+                "d": "Bottle aging"
+              },
+              "correct_answer": "a",
+              "reasoning": "Malolactic conversion (MLF) transforms sharp malic acid into softer lactic acid, contributing butter and cream flavours to Chardonnay. This is a bacterial process, not a yeast-driven fermentation. Lees stirring adds bready/nutty notes, oak adds vanilla/toast, and bottle aging adds honey/nutty complexity."
+            },
+            {
+              "question_number": 99,
+              "question_text": "Winemakers can use oak chips to give Chardonnay oak flavours.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "a",
+              "reasoning": "Winemakers can use oak chips, staves, or other oak alternatives to impart oak flavours to Chardonnay at a fraction of the cost of barrel aging. While purists prefer traditional barrel aging, oak chips are widely used for everyday Chardonnay to add vanilla, toast, and spice notes."
+            },
+            {
+              "question_number": 100,
+              "question_text": "Which of the following is not an AOC for Chardonnay?",
+              "options": {
+                "a": "Bordeaux AOC",
+                "b": "Bourgogne AOC",
+                "c": "Mâcon AOC",
+                "d": "Meursault AOC"
+              },
+              "correct_answer": "a",
+              "reasoning": "Bordeaux AOC is not associated with Chardonnay — Bordeaux whites are made from Sauvignon Blanc and Sémillon. Bourgogne AOC, Mâcon AOC, and Meursault AOC are all Burgundy appellations where Chardonnay is the primary (or only) white grape variety."
+            },
+            {
+              "question_number": 101,
+              "question_text": "Which of the following regions would Chardonnay most likely be unoaked?",
+              "options": {
+                "a": "Chablis AOC",
+                "b": "Puligny-Montrachet AOC",
+                "c": "Meursault AOC",
+                "d": "Pouilly-Fuissé AOC"
+              },
+              "correct_answer": "a",
+              "reasoning": "Chablis AOC, in northern Burgundy, is the classic region for unoaked Chardonnay. Its cool climate and Kimmeridgian limestone soils produce crisp, mineral wines. Puligny-Montrachet, Meursault, and Pouilly-Fuissé typically use oak barrel fermentation and aging."
+            },
+            {
+              "question_number": 102,
+              "question_text": "Which region is considered the heart of Burgundian Chardonnay?",
+              "options": {
+                "a": "Côte de Nuits",
+                "b": "Côte de Beaune",
+                "c": "Côte-Rôtie",
+                "d": "Côtes du Rhône"
+              },
+              "correct_answer": "b",
+              "reasoning": "Côte de Beaune is the heart of Burgundian Chardonnay, home to famous villages like Meursault, Puligny-Montrachet, and Chassagne-Montrachet. Côte de Nuits focuses primarily on Pinot Noir. Côte-Rôtie and Côtes du Rhône are Rhône Valley appellations, not Burgundy."
+            },
+            {
+              "question_number": 103,
+              "question_text": "Which region on a label would unlikely be a source of high-volume Chardonnay?",
+              "options": {
+                "a": "Central Valley",
+                "b": "Hawke’s Bay",
+                "c": "Southeastern Australia",
+                "d": "Western Cape"
+              },
+              "correct_answer": "b",
+              "reasoning": "Hawke's Bay in New Zealand is a relatively small, premium-focused region not associated with high-volume Chardonnay production. Central Valley (Chile), Southeastern Australia, and Western Cape (South Africa) are all large-scale wine regions that produce significant volumes of affordable Chardonnay."
+            },
+            {
+              "question_number": 104,
+              "question_text": "Which Californian region would have a warmer climate for Chardonnay?",
+              "options": {
+                "a": "Carneros",
+                "b": "Napa Valley",
+                "c": "Santa Barbara",
+                "d": "Sonoma"
+              },
+              "correct_answer": "b",
+              "reasoning": "Napa Valley has the warmest climate among these California options for Chardonnay. Carneros, Santa Barbara, and parts of Sonoma are all cooled by Pacific fog and ocean breezes, producing cooler-climate expressions. Napa's inland valleys receive less marine influence, resulting in riper, fuller styles."
+            },
+            {
+              "question_number": 105,
+              "question_text": "Which of the following is not an Australian region known for its Chardonnay?",
+              "options": {
+                "a": "Adelaide Hills",
+                "b": "Margaret River",
+                "c": "Walker Bay",
+                "d": "Yarra Valley"
+              },
+              "correct_answer": "c",
+              "reasoning": "Walker Bay is a South African region (known for Pinot Noir and Chardonnay), not an Australian one. Adelaide Hills, Margaret River, and Yarra Valley are all important Australian regions producing quality Chardonnay in various styles from crisp and unoaked to rich and barrel-fermented."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 11 – Sauvignon Blanc",
+          "questions": [
+            {
+              "question_number": 106,
+              "question_text": "Which of the following statements about Sauvignon Blanc is false?",
+              "options": {
+                "a": "It is an aromatic varietal",
+                "b": "It is usually high in acidity and light to medium bodied",
+                "c": "It needs a warm climate to show its herbaceous character",
+                "d": "It does not typically benefit from bottle aging"
+              },
+              "correct_answer": "c",
+              "reasoning": "Sauvignon Blanc's herbaceous character (green bell pepper, cut grass, asparagus) is actually a cool-climate trait, not a warm-climate one. In warm climates, these green characters are lost in favour of more tropical fruit. It is indeed aromatic, high-acid, and best consumed young."
+            },
+            {
+              "question_number": 107,
+              "question_text": "Which of the following is not an AOC for Sauvignon Blanc in the Loire Valley?",
+              "options": {
+                "a": "Sancerre AOC",
+                "b": "Pouilly-Fuissé AOC",
+                "c": "Touraine AOC",
+                "d": "Pouilly-Fumé AOC"
+              },
+              "correct_answer": "b",
+              "reasoning": "Pouilly-Fuissé AOC is in the Mâconnais sub-region of Burgundy and is made from Chardonnay, not Sauvignon Blanc. Sancerre, Pouilly-Fumé, and Touraine are all Loire Valley AOCs known for Sauvignon Blanc. The similar-sounding names Pouilly-Fumé (Loire/Sauvignon) and Pouilly-Fuissé (Burgundy/Chardonnay) are a common exam trap."
+            },
+            {
+              "question_number": 108,
+              "question_text": "Sémillon and Sauvignon Blanc are blended in Bordeaux because:",
+              "options": {
+                "a": "Sauvignon Blanc lacks acidity, adding Semillon increases aging potential",
+                "b": "Sémillon is an aromatic grape that can help bring flavour to Sauvignon Blanc",
+                "c": "Sauvignon Blanc benefits from additional body brought to the blend by Sémillon",
+                "d": "All of the above"
+              },
+              "correct_answer": "c",
+              "reasoning": "In Bordeaux blends, Sémillon adds body and weight to Sauvignon Blanc, which on its own can be lean and light-bodied. Sauvignon Blanc actually provides the acidity and aromatic intensity to the blend. Sémillon is not aromatic — it's Sauvignon Blanc that brings the aromatic character."
+            },
+            {
+              "question_number": 109,
+              "question_text": "Which Bordeaux AOC is home to top quality Sauvignon Blanc?",
+              "options": {
+                "a": "Haut-Médoc AOC",
+                "b": "Margaux AOC",
+                "c": "Pessac-Léognan AOC",
+                "d": "St.-Émilion AOC"
+              },
+              "correct_answer": "c",
+              "reasoning": "Pessac-Léognan AOC on the Left Bank of Bordeaux produces some of the finest dry white Bordeaux from Sauvignon Blanc and Sémillon blends. Haut-Médoc, Margaux, and St.-Émilion are primarily known for red wines, though some whites exist."
+            },
+            {
+              "question_number": 110,
+              "question_text": "The classic home for Sauvignon Blanc in New Zealand is found in:",
+              "options": {
+                "a": "Hawke’s Bay",
+                "b": "Marlborough",
+                "c": "Central Otago",
+                "d": "Walker Bay"
+              },
+              "correct_answer": "b",
+              "reasoning": "Marlborough on New Zealand's South Island is the classic home of Kiwi Sauvignon Blanc, producing intensely aromatic wines with passion fruit, gooseberry, and herbaceous notes. Hawke's Bay is known for reds, Central Otago for Pinot Noir, and Walker Bay is in South Africa."
+            },
+            {
+              "question_number": 111,
+              "question_text": "New Zealand Sauvignon Blanc can best be described as:",
+              "options": {
+                "a": "Dry, high acidity, neutral aromas",
+                "b": "Off-dry, high acidity, pungent aromas",
+                "c": "Dry, high acidity, pungent aromas",
+                "d": "Off-dry, low acidity, neutral aromas"
+              },
+              "correct_answer": "c",
+              "reasoning": "New Zealand Sauvignon Blanc is characteristically dry (not off-dry), with high acidity and pungent, intense aromas of passion fruit, gooseberry, and cut grass. The intense aromatics and bone-dry finish distinguish it from Loire Valley Sauvignon Blanc, which tends to be more restrained."
+            },
+            {
+              "question_number": 112,
+              "question_text": "Which pair of regions are known for Sauvignon Blanc in Australia?",
+              "options": {
+                "a": "Adelaide Hills and Margaret River",
+                "b": "Hunter Valley and Barossa Valley",
+                "c": "Eden Valley and Clare Valley",
+                "d": "Yarra Valley and Mornington Peninsula"
+              },
+              "correct_answer": "a",
+              "reasoning": "Adelaide Hills and Margaret River are the key Australian regions for Sauvignon Blanc. Both have cooler climates suited to this aromatic variety. Hunter Valley and Barossa Valley are too warm, while Eden Valley and Clare Valley are known for Riesling, not Sauvignon Blanc."
+            },
+            {
+              "question_number": 113,
+              "question_text": "Most of California is not suited to growing fresh, herbaceous Sauvignon Blanc because:",
+              "options": {
+                "a": "Fogs keep temperatures cool",
+                "b": "Soils are too fertile",
+                "c": "The climate is too warm",
+                "d": "The weather is too dry"
+              },
+              "correct_answer": "c",
+              "reasoning": "Most of California is too warm for the fresh, herbaceous style of Sauvignon Blanc. High temperatures cause the grape to lose its distinctive green, crisp character and develop broader tropical flavours. Only the coolest coastal areas can produce herbaceous styles."
+            },
+            {
+              "question_number": 114,
+              "question_text": "What pair of regions in South Africa are famous for Sauvignon Blanc?",
+              "options": {
+                "a": "Casablanca Valley and Central Valley",
+                "b": "Constantia and Elgin",
+                "c": "Napa Valley and Sonoma",
+                "d": "Walker Bay and Western Cape"
+              },
+              "correct_answer": "b",
+              "reasoning": "Constantia and Elgin are cool-climate regions near Cape Town in South Africa, famous for producing excellent Sauvignon Blanc. Casablanca Valley and Central Valley are in Chile, Napa and Sonoma are in California, and Walker Bay and Western Cape are South African but not the most famous Sauvignon Blanc pair."
+            },
+            {
+              "question_number": 115,
+              "question_text": "Argentina is emerging as a significant producer of high-quality Sauvignon Blanc.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "b",
+              "reasoning": "Argentina is not a significant producer of Sauvignon Blanc. The country's signature white grape is Torrontés, and its most important variety overall is Malbec. Argentina's generally warm, dry climate is not ideal for Sauvignon Blanc's cool-climate character."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 12 – Pinot Grigio/Pinot Gris",
+          "questions": [
+            {
+              "question_number": 116,
+              "question_text": "Pinot Gris is the same grape variety as Pinot Noir.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "b",
+              "reasoning": "Although Pinot Gris is a colour mutation of Pinot Noir, they are considered different grape varieties at WSET Level 2. Pinot Gris has greyish-pink skins and produces white wines, while Pinot Noir has dark skins and produces red wines. They produce very different styles of wine."
+            },
+            {
+              "question_number": 117,
+              "question_text": "Which most contributes to the stylistic differences between a Pinot Grigio and a Pinot Gris?",
+              "options": {
+                "a": "Grape-growing choices",
+                "b": "Fermentation choices",
+                "c": "Maturation choices",
+                "d": "Packaging choices"
+              },
+              "correct_answer": "a",
+              "reasoning": "Grape-growing choices are the primary driver of stylistic differences between Pinot Grigio and Pinot Gris. Higher yields and earlier harvesting in Italy produce the lighter Grigio style, while lower yields and later harvesting in Alsace produce the richer Gris style. The winemaking process is relatively similar."
+            },
+            {
+              "question_number": 118,
+              "question_text": "Compared to Pinot Grigio, Pinot Gris is typically:",
+              "options": {
+                "a": "Higher Acidity, Lighter Body, More complex Flavour",
+                "b": "Higher Acidity, Fuller Body, Less complex Flavour",
+                "c": "Lower Acidity, Lighter Body, Less complex Flavour",
+                "d": "Lower Acidity, Fuller Body, More complex Flavour"
+              },
+              "correct_answer": "d",
+              "reasoning": "Pinot Gris (Alsace style) has lower acidity, fuller body, and more complex flavour compared to Pinot Grigio (Italian style). The Italian version is deliberately made lighter and crisper through earlier harvesting and higher yields. Pinot Gris shows richer stone fruit and honey notes."
+            },
+            {
+              "question_number": 119,
+              "question_text": "Pinot Gris is known as Pinot Grigio in:",
+              "options": {
+                "a": "Germany",
+                "b": "Italy",
+                "c": "Portugal",
+                "d": "Spain"
+              },
+              "correct_answer": "b",
+              "reasoning": "Pinot Gris is known as Pinot Grigio in Italy, where 'grigio' means 'grey' in Italian (referring to the grape's greyish-pink skin colour). In Germany it's called Grauburgunder, and in France it's Pinot Gris. The name change reflects different winemaking styles."
+            },
+            {
+              "question_number": 120,
+              "question_text": "Pinot Grigio/Pinot Gris is often fermented and matured in a portion of new oak.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "b",
+              "reasoning": "Pinot Grigio/Pinot Gris is almost never fermented or matured in oak. Both the Italian and Alsatian styles aim to showcase the grape's pure fruit character. Oak would mask the delicate flavours of Pinot Grigio and overwhelm even the richer Pinot Gris style."
+            },
+            {
+              "question_number": 121,
+              "question_text": "Which pair of regions are known for producing Pinot Grigio in Italy?",
+              "options": {
+                "a": "Campania and Venezie",
+                "b": "Friuli and Veneto",
+                "c": "Piemonte and Puglia",
+                "d": "Tuscany and Marche"
+              },
+              "correct_answer": "b",
+              "reasoning": "Friuli and Veneto (including the delle Venezie IGT) are the main Italian regions for Pinot Grigio production. Friuli produces the more premium examples, while Veneto provides much of the volume. Piemonte, Puglia, Campania, and Tuscany are not particularly associated with this variety."
+            },
+            {
+              "question_number": 122,
+              "question_text": "Typical aromas and flavours for Pinot Gris in Alsace are:",
+              "options": {
+                "a": "Lemon, apple, and honey",
+                "b": "Peach, mango, and ginger",
+                "c": "Rose, clove and banana",
+                "d": "Strawberry, clove and mushroom"
+              },
+              "correct_answer": "b",
+              "reasoning": "Alsatian Pinot Gris shows pronounced flavours of stone fruit (peach), tropical fruit (mango), and spice (ginger), reflecting the grape's fuller body and lower acidity in this region. Honey can develop as a tertiary note with bottle age. These richer notes distinguish it from the lighter, more neutral Italian Pinot Grigio."
+            },
+            {
+              "question_number": 123,
+              "question_text": "Pinot Gris can come from a Premier Cru vineyard in Alsace.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "b",
+              "reasoning": "Alsace does not have a Premier Cru classification for its vineyards. It has Grand Cru (the top tier) and Alsace AOC (the regional level). Pinot Gris can come from a Grand Cru vineyard in Alsace, but there is no Premier Cru designation in the region."
+            },
+            {
+              "question_number": 124,
+              "question_text": "Which grape varieties can be classified as vendanges tardives in Alsace?",
+              "options": {
+                "a": "Pinot Gris only",
+                "b": "Pinot Gris and Riesling",
+                "c": "Gewurztraminer, Pinot Gris, Riesling, and Muscat",
+                "d": "Gewurztraminer, Pinot Gris, Riesling, and Sémillon"
+              },
+              "correct_answer": "c",
+              "reasoning": "In Alsace, only four 'noble' grape varieties can be classified as vendanges tardives (late harvest): Gewurztraminer, Pinot Gris, Riesling, and Muscat. Sémillon is a Bordeaux grape, not grown in Alsace. These four are also the only varieties permitted for Sélection de Grains Nobles."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 13 – Gewurztraminer, Viognier, & Albariño",
+          "questions": [
+            {
+              "question_number": 125,
+              "question_text": "Gewurztraminer and Viognier are often blended together.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "b",
+              "reasoning": "Gewurztraminer and Viognier are not typically blended together. They are both aromatic, full-bodied white varieties but are associated with different regions (Gewurztraminer with Alsace, Viognier with the Northern Rhône) and are almost always made as single-variety wines."
+            },
+            {
+              "question_number": 126,
+              "question_text": "Gewurztraminer is best described as:",
+              "options": {
+                "a": "Medium-bodied with medium alcohol",
+                "b": "Full-bodied with high alcohol",
+                "c": "Light-bodied with light alcohol",
+                "d": "Any of the above; it depends on the sweetness"
+              },
+              "correct_answer": "b",
+              "reasoning": "Gewurztraminer produces full-bodied wines with high alcohol. The grape naturally achieves high sugar levels during ripening, leading to higher alcohol after fermentation. Combined with its low acidity, this creates a rich, weighty wine. The name 'Gewürz' means 'spice' in German, reflecting its aromatic intensity."
+            },
+            {
+              "question_number": 127,
+              "question_text": "Albariño is the white grape of which region?",
+              "options": {
+                "a": "Priorat DOCa",
+                "b": "Rías Baixas DO",
+                "c": "Ribera del Duero DO",
+                "d": "Rioja DOCa"
+              },
+              "correct_answer": "b",
+              "reasoning": "Albariño is the signature white grape of Rías Baixas DO in northwest Spain (Galicia). This cool, maritime region produces fresh, aromatic white wines. Priorat is known for Grenache/Garnacha reds, Ribera del Duero for Tempranillo, and Rioja for both Tempranillo reds and Viura whites."
+            },
+            {
+              "question_number": 128,
+              "question_text": "Which AOC is home to the finest examples of Viognier?",
+              "options": {
+                "a": "Condrieu AOC",
+                "b": "Côte-Rôtie AOC",
+                "c": "Graves AOC",
+                "d": "Touraine AOC"
+              },
+              "correct_answer": "a",
+              "reasoning": "Condrieu AOC in the Northern Rhône Valley is the spiritual home and finest expression of Viognier. This small appellation produces rich, aromatic white wines with apricot, peach, and floral notes. Côte-Rôtie uses Viognier only as a minor blending component with Syrah."
+            },
+            {
+              "question_number": 129,
+              "question_text": "Dry, full-body, pronounced aromas of peach, apricot, and blossom best describe:",
+              "options": {
+                "a": "Albariño",
+                "b": "Gewurztraminer",
+                "c": "Pinot Gris",
+                "d": "Viognier"
+              },
+              "correct_answer": "d",
+              "reasoning": "Viognier is characterised by dry style, full body, and pronounced aromas of peach, apricot, and blossom. Its naturally low acidity and rich texture distinguish it from other aromatic whites. Albariño is lighter and crisper, Gewurztraminer has lychee and rose notes, and Pinot Gris is less aromatic."
+            },
+            {
+              "question_number": 130,
+              "question_text": "The Albariño grape is known for producing which of the following:",
+              "options": {
+                "a": "Sweet, high-acid, oaked white wines with tropical fruit character",
+                "b": "Light to medium bodied red wines with red fruit character",
+                "c": "Unoaked dry white wines with citrus and stone fruit character",
+                "d": "Simple, medium-sweet unoaked rosé wines with red fruit character"
+              },
+              "correct_answer": "c",
+              "reasoning": "Albariño produces unoaked, dry white wines with citrus (lemon, grapefruit) and stone fruit (peach) character. It has refreshing acidity and light to medium body. It is never sweet, never oaked, and exclusively a white grape — not red or rosé."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 14 – Merlot",
+          "questions": [
+            {
+              "question_number": 131,
+              "question_text": "Merlot is originally from:",
+              "options": {
+                "a": "Bordeaux",
+                "b": "Burgundy",
+                "c": "Loire Valley",
+                "d": "Rhône Valley"
+              },
+              "correct_answer": "a",
+              "reasoning": "Merlot originated in Bordeaux, France, where it remains the most widely planted grape variety. It is the dominant grape on the Right Bank (Saint-Émilion, Pomerol) and an important blending partner with Cabernet Sauvignon on the Left Bank."
+            },
+            {
+              "question_number": 132,
+              "question_text": "Riper Merlot from a warmer climate will show primary flavours of:",
+              "options": {
+                "a": "Blackcurrant and green bell pepper",
+                "b": "Blackberry and black plum",
+                "c": "Green apple and lemon",
+                "d": "Strawberry and black pepper"
+              },
+              "correct_answer": "b",
+              "reasoning": "Riper Merlot from warmer climates develops darker fruit flavours like blackberry and black plum, along with fuller body and softer tannins. Blackcurrant and green bell pepper are Cabernet Sauvignon descriptors, green apple is a white wine trait, and strawberry with black pepper describes Grenache or Syrah."
+            },
+            {
+              "question_number": 133,
+              "question_text": "When blended together, Merlot brings to Cabernet Sauvignon:",
+              "options": {
+                "a": "Lower tannin and red-fruit flavours",
+                "b": "Higher tannin and red-fruit flavours",
+                "c": "Lower tannin and dark-fruit flavours",
+                "d": "Higher tannin and dark-fruit flavours"
+              },
+              "correct_answer": "a",
+              "reasoning": "In Bordeaux blends, Merlot contributes softer tannins and red-fruit flavours (red plum, strawberry) compared to Cabernet Sauvignon's higher tannins and blackcurrant character. This softens the blend and makes it more approachable in youth. In the WSET L2 framework, moderate-climate Merlot is characterised by red fruit."
+            },
+            {
+              "question_number": 134,
+              "question_text": "Merlot typically needs more time to mature in oak and age in bottle than Cabernet Sauvignon.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "b",
+              "reasoning": "Merlot typically needs less time to mature in oak and age in bottle than Cabernet Sauvignon. Merlot's softer tannins and rounder fruit make it drinkable earlier. Cabernet Sauvignon's higher tannins and firmer structure require longer aging to soften and integrate."
+            },
+            {
+              "question_number": 135,
+              "question_text": "Which river divides Bordeaux into a Left and Right Bank?",
+              "options": {
+                "a": "Gironde",
+                "b": "Loire",
+                "c": "Rhine",
+                "d": "Rhône"
+              },
+              "correct_answer": "a",
+              "reasoning": "The Gironde estuary (formed by the confluence of the Garonne and Dordogne rivers) divides Bordeaux into Left Bank and Right Bank. The Left Bank (Médoc, Graves) favours Cabernet Sauvignon, while the Right Bank (Saint-Émilion, Pomerol) favours Merlot."
+            },
+            {
+              "question_number": 136,
+              "question_text": "Which of the following communes is not on the Left Bank?",
+              "options": {
+                "a": "Margaux",
+                "b": "Pomerol",
+                "c": "Pessac-Léognan",
+                "d": "Pauillac"
+              },
+              "correct_answer": "b",
+              "reasoning": "Pomerol is on the Right Bank of Bordeaux, known for Merlot-dominant wines. Margaux, Pessac-Léognan, and Pauillac are all Left Bank appellations within the Médoc or Graves regions, where Cabernet Sauvignon is typically the dominant grape variety."
+            },
+            {
+              "question_number": 137,
+              "question_text": "Which of the following AOCs would be mostly Merlot?",
+              "options": {
+                "a": "Haut-Médoc AOC",
+                "b": "Graves AOC",
+                "c": "St.-Émilion Grand Cru AOC",
+                "d": "Pessac-Léognan AOC"
+              },
+              "correct_answer": "c",
+              "reasoning": "St.-Émilion Grand Cru AOC is on the Right Bank of Bordeaux where Merlot dominates the blends. Haut-Médoc, Graves, and Pessac-Léognan are all Left Bank appellations where Cabernet Sauvignon typically takes the lead role, with Merlot as the supporting variety."
+            },
+            {
+              "question_number": 138,
+              "question_text": "Premium California Merlot typically shows light, subtle flavours of vanilla and coconut.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "b",
+              "reasoning": "Premium California Merlot is full-bodied with pronounced, concentrated dark fruit flavours (black plum, blackberry) and noticeable oak influence (vanilla, toast, coconut). The warm California climate produces ripe, rich wines, not light or subtle ones."
+            },
+            {
+              "question_number": 139,
+              "question_text": "Which Chilean region typically produces medium-bodied Merlots from high yields?",
+              "options": {
+                "a": "Casablanca Valley",
+                "b": "Central Valley",
+                "c": "Colchagua",
+                "d": "Maipo"
+              },
+              "correct_answer": "b",
+              "reasoning": "Central Valley in Chile is a large, warm inland region that produces high-volume, affordable Merlot from high-yielding vineyards. The resulting wines are medium-bodied and fruit-forward. Casablanca is too cool for Merlot, while Colchagua and Maipo produce more premium examples."
+            },
+            {
+              "question_number": 140,
+              "question_text": "In which Australian region does Merlot play an important role in blends with Cabernet Sauvignon?",
+              "options": {
+                "a": "Barossa Valley",
+                "b": "Coonawarra",
+                "c": "Margaret River",
+                "d": "Mornington Peninsula"
+              },
+              "correct_answer": "c",
+              "reasoning": "Margaret River in Western Australia is famous for its Bordeaux-style blends of Cabernet Sauvignon and Merlot. The region's maritime climate mirrors Bordeaux's conditions. Barossa Valley is known for Shiraz, Coonawarra for Cabernet Sauvignon, and Mornington Peninsula for Pinot Noir."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 15 – Cabernet Sauvignon",
+          "questions": [
+            {
+              "question_number": 141,
+              "question_text": "The climate of Bordeaux is best described as:",
+              "options": {
+                "a": "Cool continental",
+                "b": "Moderate maritime",
+                "c": "Warm Mediterranean",
+                "d": "Hot tropical"
+              },
+              "correct_answer": "b",
+              "reasoning": "Bordeaux has a moderate maritime climate, influenced by the Atlantic Ocean and the Gironde estuary. This creates mild winters, warm (not hot) summers, and the risk of vintage variation from autumn rain. It's neither continental (too mild) nor Mediterranean (not dry enough summers)."
+            },
+            {
+              "question_number": 142,
+              "question_text": "Which of the following statements best describes a Cabernet Sauvignon?",
+              "options": {
+                "a": "High tannin, pronounced aromatics, high acidity",
+                "b": "Medium tannin, medium aromatics, full body",
+                "c": "Soft tannin, medium aromatics, light body",
+                "d": "High tannins, high aromatics, medium acidity"
+              },
+              "correct_answer": "a",
+              "reasoning": "Cabernet Sauvignon is characterised by high tannin from its thick skins, pronounced aromatic intensity (blackcurrant, cedar, green pepper), and high acidity. These structural components give it excellent aging potential. It is neither soft in tannin nor light in body."
+            },
+            {
+              "question_number": 143,
+              "question_text": "Which flavour profile best describes a Cabernet Sauvignon?",
+              "options": {
+                "a": "Strawberry, mushroom, and barnyard",
+                "b": "Black currants, bell pepper, and mint",
+                "c": "Plum, dark cherry, and coffee",
+                "d": "Blackberry, black pepper, and liquorice"
+              },
+              "correct_answer": "b",
+              "reasoning": "Cabernet Sauvignon's signature flavour profile includes black currants (cassis), green bell pepper (from pyrazines when less ripe), and mint or cedar (often from oak aging or eucalyptus trees near vineyards). Strawberry and mushroom are Pinot Noir descriptors; black pepper and liquorice describe Syrah."
+            },
+            {
+              "question_number": 144,
+              "question_text": "Which of the following statements about Cabernet Sauvignon is true?",
+              "options": {
+                "a": "It ripens easily so can be grown in either a cool or warm climate",
+                "b": "It has its classic home on the Right Bank of Bordeaux",
+                "c": "Its high acidity and high tannins enable it to age for a long time",
+                "d": "All of the above"
+              },
+              "correct_answer": "c",
+              "reasoning": "Cabernet Sauvignon's combination of high acidity and high tannins creates a robust structure that enables long aging. It does not ripen easily — it's a late-ripening variety needing warm conditions. Its classic home is the Left Bank of Bordeaux, not the Right Bank (which favours Merlot)."
+            },
+            {
+              "question_number": 145,
+              "question_text": "Which AOC includes the sub region of Pessac-Léognan?",
+              "options": {
+                "a": "Médoc AOC",
+                "b": "Haut-Médoc AOC",
+                "c": "Graves AOC",
+                "d": "St. Émilion AOC"
+              },
+              "correct_answer": "c",
+              "reasoning": "Graves AOC is the larger appellation that encompasses the sub-region of Pessac-Léognan. Pessac-Léognan was carved out of northern Graves in 1987 as a separate AOC for its superior quality. Médoc and Haut-Médoc are separate Left Bank appellations, and St. Émilion is on the Right Bank."
+            },
+            {
+              "question_number": 146,
+              "question_text": "Which region has established itself as a source of distinctively minty Cabernet Sauvignon in Australia?",
+              "options": {
+                "a": "Coonawarra",
+                "b": "Barossa Valley",
+                "c": "Hawke’s Bay",
+                "d": "Oakville"
+              },
+              "correct_answer": "a",
+              "reasoning": "Coonawarra in South Australia is famous for its distinctive minty Cabernet Sauvignon, grown on its unique strip of terra rossa (red soil over limestone). The eucalyptus trees surrounding vineyards may contribute to this mintiness. Barossa is known for Shiraz, and Hawke's Bay and Oakville are not Australian."
+            },
+            {
+              "question_number": 147,
+              "question_text": "Which of the following statements about Napa Valley Cabernet Sauvignon is false:",
+              "options": {
+                "a": "It is a powerful wine with high, ripe tannins",
+                "b": "It has pronounced flavours of black fruits and oak",
+                "c": "It is sometimes blended with small amounts of other grape varieties",
+                "d": "It is difficult to ripen in the California climate"
+              },
+              "correct_answer": "d",
+              "reasoning": "It is false that Cabernet Sauvignon is difficult to ripen in California. Napa Valley's warm, sunny climate ripens Cabernet Sauvignon reliably, producing powerful wines with ripe tannins, pronounced black fruit, and oak influence. California is one of the most consistent regions for Cabernet Sauvignon."
+            },
+            {
+              "question_number": 148,
+              "question_text": "Which Chilean region is not a major source of Cabernet Sauvignon and Merlot?",
+              "options": {
+                "a": "Casablanca",
+                "b": "Central Valley",
+                "c": "Colchagua",
+                "d": "Maipo"
+              },
+              "correct_answer": "a",
+              "reasoning": "Casablanca Valley is a cool coastal region in Chile better suited to white varieties like Sauvignon Blanc and Chardonnay, and cooler-climate reds like Pinot Noir. Central Valley, Colchagua, and Maipo are all warmer regions that are major sources of Cabernet Sauvignon and Merlot."
+            },
+            {
+              "question_number": 149,
+              "question_text": "In which region would Carmenère be blended with Cabernet Sauvignon?",
+              "options": {
+                "a": "Calistoga",
+                "b": "Colchagua",
+                "c": "Margaret River",
+                "d": "Stellenbosch"
+              },
+              "correct_answer": "b",
+              "reasoning": "Colchagua in Chile is where Carmenère is blended with Cabernet Sauvignon. Carmenère, originally from Bordeaux, found its new home in Chile where it was long confused with Merlot. Colchagua and other Chilean valleys produce distinctive Carmenère-Cabernet blends."
+            },
+            {
+              "question_number": 150,
+              "question_text": "Which term in Bordeaux indicates a high ranking for the best wines of the region?",
+              "options": {
+                "a": "Château",
+                "b": "Cru Bourgeois",
+                "c": "Cru Classé",
+                "d": "Supérieur"
+              },
+              "correct_answer": "c",
+              "reasoning": "Cru Classé ('Classified Growth') indicates a high ranking in the famous 1855 Classification of Bordeaux, designating the best estates. Château simply means 'estate,' Cru Bourgeois is a level below Cru Classé, and Supérieur indicates slightly higher minimum alcohol, not quality ranking."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 16 – Syrah/Shiraz",
+          "questions": [
+            {
+              "question_number": 151,
+              "question_text": "Which flavour profile best describes a Syrah?",
+              "options": {
+                "a": "Strawberry, mushroom, and barnyard",
+                "b": "Black currants, green bell pepper, and cedar",
+                "c": "Red Plum, dark cherry, and coffee",
+                "d": "Blackberry, black pepper, and herbal"
+              },
+              "correct_answer": "d",
+              "reasoning": "Syrah's classic flavour profile includes blackberry, black pepper, and herbal/savoury notes (sometimes described as olive, bacon, or violet). Black currants and cedar are Cabernet Sauvignon; strawberry and mushroom are Pinot Noir; plum, cherry, and coffee are more typical of Merlot or Tempranillo."
+            },
+            {
+              "question_number": 152,
+              "question_text": "Which of the following would be a good description of a Syrah grape?",
+              "options": {
+                "a": "Large berries, thin skins, and low acidity",
+                "b": "Small berries, thin skins, and medium acidity",
+                "c": "Small berries, thick skins, and medium acidity",
+                "d": "Large berries, thick skins, and high acidity"
+              },
+              "correct_answer": "c",
+              "reasoning": "Syrah/Shiraz grapes have small berries with thick skins and medium acidity. The small berries give a high skin-to-juice ratio (concentrated colour and tannin), and the thick skins provide deep colour and firm tannins. This grape produces deeply coloured, structured wines."
+            },
+            {
+              "question_number": 153,
+              "question_text": "Syrah is used to blend with Grenache to bring:",
+              "options": {
+                "a": "More colour and softer tannins",
+                "b": "Lighter colour and higher tannins",
+                "c": "More colour and higher tannins",
+                "d": "Light colour and lower tannins"
+              },
+              "correct_answer": "c",
+              "reasoning": "When blended with Grenache (which has thin skins and low tannins), Syrah contributes both more colour and higher tannins. Grenache brings alcohol, body, and red-fruit generosity, while Syrah adds backbone, colour depth, and peppery complexity. This is the basis of Southern Rhône and GSM blends."
+            },
+            {
+              "question_number": 154,
+              "question_text": "The classic region for Syrah is:",
+              "options": {
+                "a": "The Northern Rhône",
+                "b": "The Southern Rhône",
+                "c": "The Left Bank",
+                "d": "The Right Bank"
+              },
+              "correct_answer": "a",
+              "reasoning": "The Northern Rhône Valley in France is the classic region for Syrah as a single-variety wine. Appellations like Côte-Rôtie and Hermitage produce some of the world's finest Syrah. The Southern Rhône uses Syrah mainly in blends with Grenache. The Left and Right Banks refer to Bordeaux."
+            },
+            {
+              "question_number": 155,
+              "question_text": "Among the best appellations for Syrah are:",
+              "options": {
+                "a": "Chambertin and Montrachet",
+                "b": "Côte-Rôtie and Hermitage",
+                "c": "Margaux and Pauillac",
+                "d": "St.-Émilion and Pomerol"
+              },
+              "correct_answer": "b",
+              "reasoning": "Côte-Rôtie and Hermitage are the most prestigious Northern Rhône appellations for Syrah. Chambertin and Montrachet are Grand Cru vineyards in Burgundy (Pinot Noir and Chardonnay respectively). Margaux and Pauillac are Bordeaux appellations, and St.-Émilion and Pomerol are Right Bank Bordeaux."
+            },
+            {
+              "question_number": 156,
+              "question_text": "Why are Syrah grapes hand-harvested in the Rhône Valley?",
+              "options": {
+                "a": "Grapes are harvested from old vines",
+                "b": "Noble rot only affects some of the grapes",
+                "c": "Vines are planted in gravel soils",
+                "d": "Vineyards are planted on steep slopes"
+              },
+              "correct_answer": "d",
+              "reasoning": "In the Northern Rhône, particularly Côte-Rôtie and Hermitage, Syrah vineyards are planted on very steep, terraced hillsides that make machine harvesting impossible. The steep slopes maximise sun exposure but require hand-harvesting. This contributes to the higher cost of these wines."
+            },
+            {
+              "question_number": 157,
+              "question_text": "Which Australian region has a cloudy climate that results in medium-bodied Shiraz?",
+              "options": {
+                "a": "Barossa Valley",
+                "b": "Clare Valley",
+                "c": "Hunter Valley",
+                "d": "Yarra Valley"
+              },
+              "correct_answer": "c",
+              "reasoning": "Hunter Valley in New South Wales has a warm but cloudy, humid climate. Afternoon cloud cover moderates temperatures, resulting in a medium-bodied, more elegant style of Shiraz compared to the full-bodied, rich styles from warmer, sunnier regions like Barossa Valley."
+            },
+            {
+              "question_number": 158,
+              "question_text": "Shiraz is used to produce sparkling wines in Australia.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "a",
+              "reasoning": "Australia produces unique sparkling Shiraz wines, a style found virtually nowhere else in the world. These are deep-coloured, full-bodied sparkling red wines typically made using the traditional method. They are a distinctively Australian wine style."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 17 – Gamay",
+          "questions": [
+            {
+              "question_number": 159,
+              "question_text": "Which best describes a wine made from Gamay?",
+              "options": {
+                "a": "Low Acidity, High Tannins, Strawberry and Mint flavours",
+                "b": "Medium Acidity, Medium Tannins, Dark Plum and Blackberry flavours",
+                "c": "Medium to High Acidity, Low Tannins, Blackberry and Plum flavours",
+                "d": "High Acidity, Low to Medium Tannins, Red Cherry and Raspberry flavours"
+              },
+              "correct_answer": "d",
+              "reasoning": "Gamay produces wines with high acidity, low to medium tannins, and fresh red fruit flavours like red cherry and raspberry. The grape is associated with light, fruity, easy-drinking wines. Blackberry and plum at medium to high acidity could describe a lighter Syrah; apple and lemon are white wine descriptors not appropriate for red Gamay."
+            },
+            {
+              "question_number": 160,
+              "question_text": "Which region is famous for producing wines made from Gamay?",
+              "options": {
+                "a": "Beaujolais",
+                "b": "Burgundy",
+                "c": "Rhône Valley",
+                "d": "Rioja"
+              },
+              "correct_answer": "a",
+              "reasoning": "Beaujolais, located south of Burgundy in France, is the famous home of Gamay. The region's granite soils and semi-continental climate produce the best expressions of this grape. While technically part of Burgundy administratively, Beaujolais has its own distinct identity based on Gamay."
+            },
+            {
+              "question_number": 161,
+              "question_text": "Which of these is a cru that produces wines made from Gamay?",
+              "options": {
+                "a": "Beaune",
+                "b": "Fleurie",
+                "c": "Hermitage",
+                "d": "Minervois"
+              },
+              "correct_answer": "b",
+              "reasoning": "Fleurie is one of the ten Beaujolais Crus — the highest quality tier in Beaujolais, all made from Gamay. Beaune is in the Côte de Beaune (Burgundy), Hermitage is in the Northern Rhône (Syrah), and Minervois is in the Languedoc (Grenache/Syrah/Mourvèdre blends)."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 18 – Grenache/Garnacha",
+          "questions": [
+            {
+              "question_number": 162,
+              "question_text": "Which of the following would be a good description of a Grenache grape?",
+              "options": {
+                "a": "High sugars, thin skins, and low acidity",
+                "b": "Low sugars, thin skins, and medium acidity",
+                "c": "Low sugars, thick skins, and medium acidity",
+                "d": "High sugars, thick skins, and high acidity"
+              },
+              "correct_answer": "a",
+              "reasoning": "Grenache grapes are characterised by high sugars (leading to high alcohol), thin skins (resulting in pale colour and low tannins), and low acidity. These grape characteristics explain why Grenache wines tend to be high in alcohol, light in colour, and soft in tannin."
+            },
+            {
+              "question_number": 163,
+              "question_text": "Which flavour profile best describes a Grenache?",
+              "options": {
+                "a": "Strawberry, raspberry, and white pepper",
+                "b": "Black currants, bell pepper, and cedar",
+                "c": "Plum, dark cherry, and coffee",
+                "d": "Blackberry, black pepper, and liquorice"
+              },
+              "correct_answer": "a",
+              "reasoning": "Grenache's flavour profile centres on red fruits — strawberry, raspberry — and white pepper spice. These lighter, red-fruit flavours reflect its thin skins. Black currants and cedar are Cabernet Sauvignon; blackberry and black pepper are Syrah; plum, cherry, and coffee are Merlot/Tempranillo."
+            },
+            {
+              "question_number": 164,
+              "question_text": "Which pair of grape varieties are commonly blended with Grenache?",
+              "options": {
+                "a": "Cabernet Sauvignon and Merlot",
+                "b": "Gamay and Pinot Noir",
+                "c": "Sangiovese and Primitivo",
+                "d": "Syrah and Mourvèdre"
+              },
+              "correct_answer": "d",
+              "reasoning": "Grenache is most famously blended with Syrah and Mourvèdre in GSM blends, found in the Southern Rhône (e.g. Châteauneuf-du-Pape, Côtes du Rhône) and Australia (e.g. Barossa Valley, McLaren Vale). Syrah adds colour, tannin, and peppery spice, while Mourvèdre adds structure and earthy complexity to Grenache's fruit-forward character."
+            },
+            {
+              "question_number": 165,
+              "question_text": "Grenache is often used to produce rosé wines.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "a",
+              "reasoning": "Grenache's thin skins and red-fruit character make it excellent for rosé production. Provence rosé, Tavel, and many Spanish rosados are Grenache-based. Short skin contact extracts enough pale pink colour without excessive tannin, producing the light, refreshing style rosé drinkers enjoy."
+            },
+            {
+              "question_number": 166,
+              "question_text": "Which region would see red wines made mostly from Grenache?",
+              "options": {
+                "a": "Côtes du Rhône",
+                "b": "Côte de Beaune",
+                "c": "Côte-Rôtie",
+                "d": "Côte de Nuits"
+              },
+              "correct_answer": "a",
+              "reasoning": "Côtes du Rhône in the Southern Rhône Valley is where Grenache dominates red wine blends. Côte de Beaune and Côte de Nuits are Burgundy regions (Chardonnay and Pinot Noir). Côte-Rôtie is Northern Rhône, where Syrah dominates as a single variety."
+            },
+            {
+              "question_number": 167,
+              "question_text": "Which of the below is a Grenache-based cru in the Southern Rhône?",
+              "options": {
+                "a": "Châteauneuf-du-Pape AOC",
+                "b": "Condrieu AOC",
+                "c": "Hermitage AOC",
+                "d": "Minervois AOC"
+              },
+              "correct_answer": "a",
+              "reasoning": "Châteauneuf-du-Pape AOC is the most prestigious Grenache-based cru in the Southern Rhône. It allows up to 13 grape varieties but Grenache dominates. Condrieu is Northern Rhône (Viognier), Hermitage is Northern Rhône (Syrah), and Minervois is in the Languedoc."
+            },
+            {
+              "question_number": 168,
+              "question_text": "The most powerful expression of Garnacha in Spain is from:",
+              "options": {
+                "a": "Catalunya DO",
+                "b": "Navarra DO",
+                "c": "Priorat DOCa",
+                "d": "Rioja DOCa"
+              },
+              "correct_answer": "c",
+              "reasoning": "Priorat DOCa in Catalonia produces Spain's most powerful Garnacha-based wines from old vines grown on steep, slate-soil hillsides. The extreme conditions and low yields create intense, concentrated wines. Catalunya DO is a broader region, Navarra makes lighter styles, and Rioja uses Tempranillo primarily."
+            },
+            {
+              "question_number": 169,
+              "question_text": "Which of the following pairs of regions is home to many old vine Grenache?",
+              "options": {
+                "a": "Barossa Valley and McLaren Vale",
+                "b": "Casablanca Valley and Colchagua",
+                "c": "Central Otago and Hawke’s Bay",
+                "d": "Stellenbosch and Walker Bay"
+              },
+              "correct_answer": "a",
+              "reasoning": "Barossa Valley and McLaren Vale in South Australia are home to some of the world's oldest Grenache vines, some over 100 years old. These old vines produce tiny quantities of intensely concentrated fruit. The other region pairs listed are not particularly associated with old-vine Grenache."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 19 – Tempranillo",
+          "questions": [
+            {
+              "question_number": 170,
+              "question_text": "Which best describes a wine made from Tempranillo?",
+              "options": {
+                "a": "Low Acidity, High Tannins, Blackcurrant and Green Bell Pepper flavours",
+                "b": "Medium Acidity, Medium Tannins, Red Cherry and Blackberry flavours",
+                "c": "Medium to High Acidity, Low Tannins, Peach and Pineapple flavours",
+                "d": "High Acidity, Medium to High Tannins, Dark Plum and Black pepper flavours"
+              },
+              "correct_answer": "b",
+              "reasoning": "Tempranillo produces wines with medium acidity, medium tannins, and flavours of red cherry, blackberry, and red plum, with strawberry and vanilla developing with oak aging. Blackcurrant and green bell pepper are Cabernet Sauvignon descriptors; peach and pineapple are white wine descriptors; dark plum and black pepper are more characteristic of Syrah."
+            },
+            {
+              "question_number": 171,
+              "question_text": "Which term does not appear on a Spanish label?",
+              "options": {
+                "a": "Classico",
+                "b": "Gran Reserva",
+                "c": "Reserva",
+                "d": "None of the above"
+              },
+              "correct_answer": "a",
+              "reasoning": "Classico is an Italian term (used for Chianti Classico, Soave Classico, etc.), not a Spanish labelling term. Gran Reserva and Reserva are both official Spanish aging categories indicating minimum periods of oak and bottle maturation."
+            },
+            {
+              "question_number": 172,
+              "question_text": "Which region is the most famous for Tempranillo-based wines in Spain?",
+              "options": {
+                "a": "Catalunya DO",
+                "b": "Priorat DOCa",
+                "c": "Rías Baixas DO",
+                "d": "Rioja DOCa"
+              },
+              "correct_answer": "d",
+              "reasoning": "Rioja DOCa is the most famous Spanish region for Tempranillo-based wines. It produces wines ranging from young Joven to long-aged Gran Reserva. Catalunya is a broad region, Priorat focuses on Garnacha, and Rías Baixas is known for Albariño white wines."
+            },
+            {
+              "question_number": 173,
+              "question_text": "In Spain, the term Crianza indicates a wine that will show the most pronounced tertiary aromas.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "b",
+              "reasoning": "Crianza is the shortest aging category in Spain, requiring the least time in oak and bottle. Wines labelled Gran Reserva show the most pronounced tertiary aromas (vanilla, leather, dried fruit) from extended oak and bottle aging. Crianza wines still show primarily fresh fruit character."
+            },
+            {
+              "question_number": 174,
+              "question_text": "In which region does Tempranillo produce very full-bodied wines with dark fruit character?",
+              "options": {
+                "a": "Rías Baixas DO",
+                "b": "Ribera del Duero DO",
+                "c": "Rioja DOCa",
+                "d": "All of the above"
+              },
+              "correct_answer": "b",
+              "reasoning": "Ribera del Duero DO, located on Spain's central plateau at high altitude, produces very full-bodied Tempranillo (locally called Tinto Fino) with dark fruit character. The extreme continental climate with hot days and cold nights creates concentrated, powerful wines compared to the more elegant Rioja style."
+            },
+            {
+              "question_number": 175,
+              "question_text": "Which is the correct order for aging minimums in Spain from shortest to longest?",
+              "options": {
+                "a": "Crianza, Joven, Gran Reserva, Reserva",
+                "b": "Gran Reserva, Reserva, Crianza, Joven",
+                "c": "Joven, Crianza, Reserva, Gran Reserva",
+                "d": "Reserva, Gran Reserva, Joven, Crianza"
+              },
+              "correct_answer": "c",
+              "reasoning": "The Spanish aging hierarchy from shortest to longest is: Joven (young, minimal aging), Crianza (minimum 2 years, with at least 6 months in oak), Reserva (minimum 3 years, with at least 1 year in oak), Gran Reserva (minimum 5 years, with at least 18 months in oak)."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 20 – Carmenère, Malbec, & Pinotage",
+          "questions": [
+            {
+              "question_number": 176,
+              "question_text": "A black grape unique in South Africa is:",
+              "options": {
+                "a": "Barbera",
+                "b": "Carmenère",
+                "c": "Malbec",
+                "d": "Pinotage"
+              },
+              "correct_answer": "d",
+              "reasoning": "Pinotage is a grape variety unique to South Africa, created in 1925 by crossing Pinot Noir and Cinsaut (then called Hermitage). It produces distinctive wines with smoky, earthy character. Carmenère is Chilean/Bordeaux, Malbec is Argentine/French, and Barbera is Italian."
+            },
+            {
+              "question_number": 177,
+              "question_text": "Which variety native to southwest France is the most important black grape variety in Argentina?",
+              "options": {
+                "a": "Carmenère",
+                "b": "Grenache",
+                "c": "Malbec",
+                "d": "Pinotage"
+              },
+              "correct_answer": "c",
+              "reasoning": "Malbec, originally from southwest France (Cahors), became Argentina's signature grape variety, particularly in the high-altitude vineyards of Mendoza. Argentine Malbec produces deeply coloured, full-bodied wines with blackberry, plum, and violet notes."
+            },
+            {
+              "question_number": 178,
+              "question_text": "Which variety native to Bordeaux is widely grown in Chile?",
+              "options": {
+                "a": "Carmenère",
+                "b": "Malbec",
+                "c": "Pinotage",
+                "d": "Sémillon"
+              },
+              "correct_answer": "a",
+              "reasoning": "Carmenère originated in Bordeaux but is now widely grown in Chile, where it was long mistaken for Merlot. It produces distinctive wines with herbal notes (green pepper when under-ripe) and dark fruit character. It is virtually extinct in Bordeaux today."
+            },
+            {
+              "question_number": 179,
+              "question_text": "Deeply coloured, high tannins, full body, and flavours of blackberry and eucalyptus best describes a:",
+              "options": {
+                "a": "Carmenère",
+                "b": "Malbec",
+                "c": "Nebbiolo",
+                "d": "Pinotage"
+              },
+              "correct_answer": "a",
+              "reasoning": "Carmenère is known for its deep colour, high tannins, full body, and distinctive flavours of blackberry and eucalyptus, along with green pepper and spice notes. Originally from Bordeaux, it is now most associated with Chile. Malbec tends toward violet and plum notes, Nebbiolo is lighter in colour with high acidity, and Pinotage has smoky character."
+            },
+            {
+              "question_number": 180,
+              "question_text": "Pinotage is sometimes blended with Cabernet Sauvignon and Merlot to create:",
+              "options": {
+                "a": "Amarone della Valpolicella",
+                "b": "Cape Blends",
+                "c": "Côtes du Rhône-Villages",
+                "d": "Méthode Cap Classique"
+              },
+              "correct_answer": "b",
+              "reasoning": "Cape Blends are a distinctly South African wine style that blend Pinotage with Bordeaux varieties (Cabernet Sauvignon and Merlot). These blends aim to showcase South Africa's unique grape alongside international varieties. Amarone is Italian, Côtes du Rhône is French, and Méthode Cap Classique is a sparkling wine."
+            },
+            {
+              "question_number": 181,
+              "question_text": "Malbec is commonly blended with Garnacha in Mendoza.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "b",
+              "reasoning": "Malbec in Mendoza is not commonly blended with Garnacha (Grenache). It is more commonly made as a single variety or blended with Cabernet Sauvignon, Merlot, or Bonarda. Garnacha is associated with Spanish and Southern Rhône blends, not Argentine winemaking."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 21 – Cortese, Garganega, Verdicchio, & Fiano",
+          "questions": [
+            {
+              "question_number": 182,
+              "question_text": "The grape of Soave is:",
+              "options": {
+                "a": "Cortese",
+                "b": "Fiano",
+                "c": "Garganega",
+                "d": "Verdicchio"
+              },
+              "correct_answer": "c",
+              "reasoning": "Garganega is the primary grape of Soave DOC in the Veneto region of northeastern Italy. It produces light, delicate white wines with almond and citrus notes. Cortese is the grape of Gavi, Fiano is from Campania, and Verdicchio is from the Marche."
+            },
+            {
+              "question_number": 183,
+              "question_text": "Gavi DOCG is located in which part of Italy?",
+              "options": {
+                "a": "Campania",
+                "b": "Marche",
+                "c": "Piemonte",
+                "d": "Veneto"
+              },
+              "correct_answer": "c",
+              "reasoning": "Gavi DOCG is located in Piemonte (Piedmont) in northwest Italy. The region is better known for its red wines (Barolo, Barbaresco), but Gavi provides a notable white wine from the Cortese grape. Campania, Marche, and Veneto are different Italian regions."
+            },
+            {
+              "question_number": 184,
+              "question_text": "The main grape of Gavi DOCG is:",
+              "options": {
+                "a": "Cortese",
+                "b": "Fiano",
+                "c": "Garganega",
+                "d": "Verdicchio"
+              },
+              "correct_answer": "a",
+              "reasoning": "Cortese is the main grape variety of Gavi DOCG, producing dry, crisp white wines with citrus and almond notes. The full name Gavi di Gavi indicates wine from the commune of Gavi itself. Fiano is from Campania, Garganega from Veneto, and Verdicchio from Marche."
+            },
+            {
+              "question_number": 185,
+              "question_text": "Typical aromas and flavours of Fiano include:",
+              "options": {
+                "a": "Blossom, pear, and vanilla",
+                "b": "Lemon, fennel, and apple",
+                "c": "Peach, melon, and mango",
+                "d": "Strawberry, raspberry, and red cherry"
+              },
+              "correct_answer": "c",
+              "reasoning": "Fiano produces wines with tropical and stone fruit aromas including peach, melon, and mango, distinguishing it from the crisper, more citrus-driven Italian whites. It has fuller body and lower acidity than Cortese, Garganega, or Verdicchio, and is most associated with Campania in southern Italy."
+            },
+            {
+              "question_number": 186,
+              "question_text": "An important DOC in the Marche region is ___________ dei Castelli di Jesi.",
+              "options": {
+                "a": "Cortese",
+                "b": "Garganega",
+                "c": "Fiano",
+                "d": "Verdicchio"
+              },
+              "correct_answer": "d",
+              "reasoning": "Verdicchio dei Castelli di Jesi is an important DOC in the Marche region of central-eastern Italy. Verdicchio produces crisp, refreshing whites with citrus and herbal notes. The grape's name comes from 'verde' (green), referring to the greenish tinge of its wines."
+            },
+            {
+              "question_number": 187,
+              "question_text": "Soave wines are always white and can be either dry or sweet.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "a",
+              "reasoning": "Soave wines, made primarily from Garganega in the Veneto, are always white and can range from dry to sweet (Recioto di Soave is the sweet version made from dried grapes). The DOC does not produce red or rosé wines."
+            },
+            {
+              "question_number": 188,
+              "question_text": "Which Italian white variety typically has the fuller body and lower acidity?",
+              "options": {
+                "a": "Cortese",
+                "b": "Garganega",
+                "c": "Fiano",
+                "d": "Verdicchio"
+              },
+              "correct_answer": "c",
+              "reasoning": "Fiano typically has the fullest body and lowest acidity among these Italian white varieties. Its southern Italian origin (Campania) means warmer growing conditions, which naturally produce riper grapes with lower acidity and more body compared to the northern varieties Cortese, Garganega, and Verdicchio."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 22 – Nebbiolo, Barbera, & Corvina",
+          "questions": [
+            {
+              "question_number": 189,
+              "question_text": "Which of the below is not a red wine from Piemonte?",
+              "options": {
+                "a": "Brunello di Montalcino DOCG",
+                "b": "Barolo DOCG",
+                "c": "Barbera d’Asti DOCG",
+                "d": "Barbaresco DOCG"
+              },
+              "correct_answer": "a",
+              "reasoning": "Brunello di Montalcino DOCG is from Tuscany, made from Sangiovese (locally called Brunello), not from Piemonte. Barolo DOCG, Barbaresco DOCG, and Barbera d'Asti DOCG are all Piemonte wines. This is a common exam question testing knowledge of Italian wine geography."
+            },
+            {
+              "question_number": 190,
+              "question_text": "Which grape is used to make Barolo DOCG?",
+              "options": {
+                "a": "Barbera",
+                "b": "Corvina",
+                "c": "Nebbiolo",
+                "d": "Sangiovese"
+              },
+              "correct_answer": "c",
+              "reasoning": "Nebbiolo is the grape behind Barolo DOCG, one of Italy's most prestigious red wines. Despite its pale garnet colour, Nebbiolo produces powerfully structured wines with high tannins and high acidity. Barbera and Corvina are different Italian varieties, and Sangiovese is the grape of Chianti and Brunello."
+            },
+            {
+              "question_number": 191,
+              "question_text": "High acidity, high tannins, with red-fruit, dried herbs, and floral aromas best describes a:",
+              "options": {
+                "a": "Barbera",
+                "b": "Corvina",
+                "c": "Nebbiolo",
+                "d": "Montepulciano"
+              },
+              "correct_answer": "c",
+              "reasoning": "Nebbiolo is uniquely characterised by high acidity, high tannins, and aromas of red fruit, dried herbs, roses, and tar. Despite being pale in colour, it is intensely structured. Barbera has high acid but low tannin, Corvina is lighter overall, and Montepulciano is fuller with softer tannins."
+            },
+            {
+              "question_number": 192,
+              "question_text": "A wine from Barbera d’Asti DOCG makes similarly powerful wines as a Barolo DOCG.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "b",
+              "reasoning": "Barbera d'Asti DOCG does not make wines as powerful as Barolo. Barbera produces medium-bodied wines with high acidity, low tannins, and fresh cherry/plum fruit — a very different style from Barolo's powerful, tannic, age-worthy Nebbiolo. Barbera is meant to be enjoyed younger and is more approachable."
+            },
+            {
+              "question_number": 193,
+              "question_text": "Which is the main grape of a Valpolicella blend?",
+              "options": {
+                "a": "Barbera",
+                "b": "Corvina",
+                "c": "Garganega",
+                "d": "Nebbiolo"
+              },
+              "correct_answer": "b",
+              "reasoning": "Corvina is the main grape in Valpolicella blends from the Veneto region. It contributes cherry fruit flavours and is the key variety in Valpolicella DOC, Amarone, and Recioto. Barbera and Nebbiolo are Piemonte grapes, and Garganega is used for Soave whites."
+            },
+            {
+              "question_number": 194,
+              "question_text": "Which pair of wines are made using the appassimento method?",
+              "options": {
+                "a": "Amarone della Valpolicella DOCG & Valpolicella Classico DOC",
+                "b": "Recioto della Valpolicella DOCG & Amarone della Valpolicella DOCG",
+                "c": "Valpolicella DOC & Valpolicella Classico DOC",
+                "d": "Valpolicella Classico DOC & Recioto della Valpolicella DOCG"
+              },
+              "correct_answer": "b",
+              "reasoning": "The appassimento method (drying grapes on racks after harvest) is used for both Recioto della Valpolicella DOCG (sweet) and Amarone della Valpolicella DOCG (dry). Standard Valpolicella DOC and Valpolicella Classico DOC are made from fresh, undried grapes. The drying concentrates sugars and flavours."
+            },
+            {
+              "question_number": 195,
+              "question_text": "In which region is Corvina most important?",
+              "options": {
+                "a": "Abruzzo",
+                "b": "Piemonte",
+                "c": "Tuscany",
+                "d": "Veneto"
+              },
+              "correct_answer": "d",
+              "reasoning": "Corvina is most important in the Veneto region, specifically in the Valpolicella area east of Verona. It is the basis of Valpolicella, Amarone, and Recioto wines. Abruzzo is known for Montepulciano, Piemonte for Nebbiolo and Barbera, and Tuscany for Sangiovese."
+            },
+            {
+              "question_number": 196,
+              "question_text": "The appassimento method concentrates sugars in grapes by:",
+              "options": {
+                "a": "Botrytis fungus developing on the skins",
+                "b": "Harvesting grapes later in the season",
+                "c": "Freezing the grapes on the vines",
+                "d": "Drying the grapes after the harvest"
+              },
+              "correct_answer": "d",
+              "reasoning": "The appassimento method involves drying harvested grapes on racks or in well-ventilated rooms for several months after harvest. This dehydrates the grapes, concentrating sugars and flavours. The method can produce sweet wines (Recioto) or dry wines (Amarone, where fermentation continues to dryness). It is different from botrytis (fungal), late harvest (on the vine), and ice wine (frozen grapes)."
+            },
+            {
+              "question_number": 197,
+              "question_text": "Wines made from Barbera are typically more enjoyable at a younger stage than Nebbiolo.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "a",
+              "reasoning": "Barbera wines, with their high acidity, low tannins, and fresh fruit character, are more enjoyable when young compared to Nebbiolo. Nebbiolo's high tannins and complex structure require years of aging to soften and develop. This makes Barbera the everyday drinking wine of Piemonte."
+            },
+            {
+              "question_number": 198,
+              "question_text": "Which best describes an Amarone della Valpolicella?",
+              "options": {
+                "a": "Dry, Full Body, High Alcohol, High Tannins",
+                "b": "Off-dry, Medium Body, Medium Alcohol, Medium Tannins",
+                "c": "Medium, Light Body, Low Alcohol, Low Tannins",
+                "d": "Sweet, Full Body, Medium Alcohol, Medium Tannins"
+              },
+              "correct_answer": "a",
+              "reasoning": "Amarone della Valpolicella is a dry wine (fermentation continues until almost all sugar is consumed) with full body, high alcohol (typically 15-16%), and high tannins from the concentration of grape components during the appassimento drying process. Despite its dried-grape origins, it is not sweet."
+            }
+          ]
+        },
+        {
+          "chapter_title": "Chapter 23 – Sangiovese & Montepulciano",
+          "questions": [
+            {
+              "question_number": 199,
+              "question_text": "The term Classico on an Italian label indicates:",
+              "options": {
+                "a": "The wine is made from Sangiovese",
+                "b": "The wine comes from a historic centre of a wine region",
+                "c": "The wine has been aged for a minimum set number of months",
+                "d": "Both the grape variety and the wine region"
+              },
+              "correct_answer": "b",
+              "reasoning": "Classico on an Italian wine label indicates the wine comes from the historic centre or original zone of a wine region. For example, Chianti Classico comes from the original Chianti area between Florence and Siena. It does not refer to grape variety, aging requirements, or a combination of both."
+            },
+            {
+              "question_number": 200,
+              "question_text": "The term riserva on an Italian wine label indicates:",
+              "options": {
+                "a": "The wine has been aged for a minimum number of months",
+                "b": "The wine is of a lower minimum alcohol",
+                "c": "The wine is from the best vineyards",
+                "d": "None of the above; it has no legal implications"
+              },
+              "correct_answer": "a",
+              "reasoning": "Riserva on an Italian label indicates the wine has undergone a longer minimum aging period than the standard version. The exact requirements vary by appellation but always specify a minimum time in oak and/or bottle. It signifies extended aging, not best vineyards, lower alcohol, or anything else."
+            },
+            {
+              "question_number": 201,
+              "question_text": "Chianti is dominated by which grape variety?",
+              "options": {
+                "a": "Corvina",
+                "b": "Montepulciano",
+                "c": "Nebbiolo",
+                "d": "Sangiovese"
+              },
+              "correct_answer": "d",
+              "reasoning": "Sangiovese is the dominant grape variety in Chianti DOCG and Chianti Classico DOCG. It must constitute the majority of the blend (minimum 80% in Chianti Classico). Corvina is Valpolicella, Montepulciano is Abruzzo, and Nebbiolo is Barolo/Barbaresco."
+            },
+            {
+              "question_number": 202,
+              "question_text": "Which of these wines is not made with Sangiovese?",
+              "options": {
+                "a": "Chianti Classico",
+                "b": "Brunello di Montalcino",
+                "c": "Montepulciano d’Abruzzo",
+                "d": "None of the above"
+              },
+              "correct_answer": "c",
+              "reasoning": "Montepulciano d'Abruzzo DOC is made from the Montepulciano grape (not Sangiovese), which is confusingly different from the Tuscan town of Montepulciano where Vino Nobile di Montepulciano is made from Sangiovese. Chianti Classico and Brunello di Montalcino are both Sangiovese-based."
+            },
+            {
+              "question_number": 203,
+              "question_text": "Which of the following best describes a wine made from Sangiovese?",
+              "options": {
+                "a": "Low Acidity, Low Tannins, Red Cherry, Red Plum aromas",
+                "b": "Medium Acidity, Medium Tannins, Black Cherry, Black Plum aromas",
+                "c": "Medium to High Acidity, Medium Tannins, Peach, Pineapple aromas",
+                "d": "High Acidity, High Tannins, Red Cherry, Dried Herbs aromas"
+              },
+              "correct_answer": "d",
+              "reasoning": "Sangiovese is characterised by high acidity, high tannins, and aromas of red cherry, dried herbs, and sometimes leather or tobacco with age. These structural features make it excellent for aging. The high acid makes it a natural partner for tomato-based Italian cuisine."
+            },
+            {
+              "question_number": 204,
+              "question_text": "Which of the following is not a wine made from Sangiovese?",
+              "options": {
+                "a": "Chianti DOCG",
+                "b": "Chianti Classico DOCG",
+                "c": "Chianti Classico Riserva DOCG",
+                "d": "Recioto di Chianti DOCG"
+              },
+              "correct_answer": "d",
+              "reasoning": "There is no 'Recioto di Chianti DOCG' — this is a fictitious name. Recioto is a term associated with Veneto (Recioto della Valpolicella, Recioto di Soave), not Tuscany. Chianti DOCG, Chianti Classico DOCG, and Chianti Classico Riserva DOCG are all real Sangiovese-based wines."
+            },
+            {
+              "question_number": 205,
+              "question_text": "Montepulciano d’Abruzzo is a white wine.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "b",
+              "reasoning": "Montepulciano d'Abruzzo is a red wine, not a white wine. Made from the Montepulciano grape in the Abruzzo region, it produces medium to full-bodied red wines with soft tannins, deep colour, and dark fruit flavours. It is Italy's second most planted red grape variety after Sangiovese."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_title": "Section 4: Other Styles of Wine",
+      "chapters": [
+        {
+          "chapter_title": "Chapter 24 – Sparkling Wines",
+          "questions": [
+            {
+              "question_number": 206,
+              "question_text": "Broadly speaking, two categories of sparkling wine are:",
+              "options": {
+                "a": "Barrel-fermented and Tank-fermented",
+                "b": "Barrel-fermented and Bottle-fermented",
+                "c": "Bottle-fermented and Tank-fermented",
+                "d": "Bottle-fermented and Malolactic-fermented"
+              },
+              "correct_answer": "c",
+              "reasoning": "The two broad categories of sparkling wine are bottle-fermented (traditional method, used for Champagne and Cava) and tank-fermented (Charmat/tank method, used for Prosecco and Asti). The key difference is where the second fermentation takes place. Barrel fermentation is used for still wines."
+            },
+            {
+              "question_number": 207,
+              "question_text": "Generally speaking, how much will the alcohol of a base wine increase during second fermentation?",
+              "options": {
+                "a": "1 – 2%",
+                "b": "4 - 6%",
+                "c": "10 - 12%",
+                "d": "15 – 20%"
+              },
+              "correct_answer": "a",
+              "reasoning": "The second fermentation in sparkling wine production typically increases alcohol by only 1-2%, bringing a base wine from about 11% to roughly 12-12.5%. This modest increase comes from the small amount of sugar and yeast added (liqueur de tirage) to create the bubbles."
+            },
+            {
+              "question_number": 208,
+              "question_text": "Stopping fermentation by filtering out the yeast results in a sparkling wine that is:",
+              "options": {
+                "a": "Sweet with low alcohol",
+                "b": "Sweet with high alcohol",
+                "c": "Dry with low alcohol",
+                "d": "Dry with high alcohol"
+              },
+              "correct_answer": "a",
+              "reasoning": "Stopping fermentation early by filtering out yeast leaves residual sugar in the wine (making it sweet) and results in lower alcohol because not all sugar was converted. This technique is used for Asti DOCG, which is characteristically sweet with low alcohol (around 7-9%)."
+            },
+            {
+              "question_number": 209,
+              "question_text": "Which style of sparkling wine is not a tank-method sparkling wine?",
+              "options": {
+                "a": "Asti",
+                "b": "Cava",
+                "c": "Prosecco",
+                "d": "None of the above"
+              },
+              "correct_answer": "b",
+              "reasoning": "Cava is made using the traditional method (bottle fermentation), not the tank method. It is Spain's most important sparkling wine. Asti and Prosecco are both made using the tank (Charmat) method. This is a key distinction in sparkling wine production methods."
+            },
+            {
+              "question_number": 210,
+              "question_text": "Glera forms the base to which sparkling wine?",
+              "options": {
+                "a": "Asti",
+                "b": "Cava",
+                "c": "Méthode Cap Classique",
+                "d": "Prosecco"
+              },
+              "correct_answer": "d",
+              "reasoning": "Glera is the grape variety that forms the base of Prosecco. This Italian grape produces the light, fresh, fruity sparkling wine primarily from the Veneto and Friuli regions. Asti is made from Muscat, Cava from Spanish varieties, and Méthode Cap Classique from Champagne varieties."
+            },
+            {
+              "question_number": 211,
+              "question_text": "Sweet, fruity, and light-bodied best describes which sparkling wine?",
+              "options": {
+                "a": "Asti",
+                "b": "Brut Champagne",
+                "c": "Cava",
+                "d": "All of the above"
+              },
+              "correct_answer": "a",
+              "reasoning": "Asti DOCG from Piemonte is sweet, fruity, and light-bodied, made from Muscat grapes using the tank method with arrested fermentation to retain sweetness. Brut Champagne is dry, and Cava is typically dry to off-dry. Asti's low alcohol (7-9%) and sweet, grapey character distinguish it."
+            },
+            {
+              "question_number": 212,
+              "question_text": "Which factor adds bready complexity to a bottle-fermented sparkling wine?",
+              "options": {
+                "a": "Aging wines in oak barrels",
+                "b": "Extended contact with dead yeast cells",
+                "c": "Adding a mixture of sugar and yeasts",
+                "d": "Adding a mixture of sugar and wine"
+              },
+              "correct_answer": "b",
+              "reasoning": "Extended contact with dead yeast cells (lees aging/autolysis) adds biscuity, bready, brioche-like complexity to bottle-fermented sparkling wines. This is why Champagne regulations require minimum lees aging periods. The yeast cells break down over time, releasing compounds that create these complex flavours."
+            },
+            {
+              "question_number": 213,
+              "question_text": "What is the correct order for the production of a bottle-fermented sparkling wine?",
+              "options": {
+                "a": "Second-fermentation, yeast autolysis, disgorgement, dosage",
+                "b": "Dosage, second-fermentation, yeast autolysis, disgorgement",
+                "c": "Second-fermentation, disgorgement, dosage, yeast autolysis",
+                "d": "Yeast autolysis, disgorgement, second-fermentation, dosage"
+              },
+              "correct_answer": "a",
+              "reasoning": "The correct order for traditional method sparkling wine production is: second fermentation (in bottle, creating bubbles), yeast autolysis (aging on lees for complexity), disgorgement (removing dead yeast cells), dosage (adding sugar/wine mixture to adjust sweetness). Each step must precede the next."
+            },
+            {
+              "question_number": 214,
+              "question_text": "What is added to a base wine to initiate a second fermentation in a bottle-fermented sparkling wine?",
+              "options": {
+                "a": "Wine only",
+                "b": "Sugar and yeast",
+                "c": "Alcohol, sugar, and yeast",
+                "d": "Alcohol and wine"
+              },
+              "correct_answer": "b",
+              "reasoning": "The liqueur de tirage, added to initiate second fermentation, consists of sugar and yeast (plus a small amount of wine as a carrier). The sugar provides food for the yeast, which produces carbon dioxide (bubbles) and a small amount of additional alcohol. No extra alcohol is directly added."
+            },
+            {
+              "question_number": 215,
+              "question_text": "Biscuity, bready flavours in a bottle-fermented sparkling wine are described as:",
+              "options": {
+                "a": "Frizzante",
+                "b": "Autolytic",
+                "c": "Dosage",
+                "d": "Remuage"
+              },
+              "correct_answer": "b",
+              "reasoning": "Autolytic flavours — biscuity, bready, brioche-like — come from the breakdown (autolysis) of dead yeast cells during extended lees aging. Frizzante means lightly sparkling, dosage is the sugar/wine mixture added after disgorgement, and remuage (riddling) is the process of collecting yeast in the bottle neck."
+            },
+            {
+              "question_number": 216,
+              "question_text": "“Riddling” refers to which part of the traditional method of making sparkling wine?",
+              "options": {
+                "a": "Adding sugar and yeast to start a second-fermentation",
+                "b": "Aging sparkling wines on their lees",
+                "c": "Turning the bottles to collect yeast cells at the neck",
+                "d": "Removing dead yeast cells and topping up with a sugar and wine mixture"
+              },
+              "correct_answer": "c",
+              "reasoning": "Riddling (remuage) is the process of gradually turning and tilting bottles to collect dead yeast cells in the neck for removal. Bottles are rotated and increasingly angled downward over several weeks. This prepares the wine for disgorgement. It can be done by hand or by machine (gyropalette)."
+            },
+            {
+              "question_number": 217,
+              "question_text": "The purpose for disgorging a bottle-fermented wine is to:",
+              "options": {
+                "a": "Add carbon-dioxide to the wine",
+                "b": "Add extra levels of alcohol to the wine",
+                "c": "Remove dead yeast cells",
+                "d": "Remove surplus wine"
+              },
+              "correct_answer": "c",
+              "reasoning": "Disgorgement removes dead yeast cells from the bottle after riddling has collected them in the neck. The neck is frozen, the cap removed, and the plug of frozen yeast shoots out. The bottle is then topped up with dosage. This produces a clear, yeast-free sparkling wine."
+            },
+            {
+              "question_number": 218,
+              "question_text": "Which term refers to an automated system for riddling?",
+              "options": {
+                "a": "Dosage",
+                "b": "Gyropalette",
+                "c": "Liqueuer d’expédition",
+                "d": "Méthode traditionelle"
+              },
+              "correct_answer": "b",
+              "reasoning": "Gyropalette is the automated mechanical system that performs riddling (remuage). It rotates and tilts large crates of bottles, accomplishing in days what manual riddling takes weeks to achieve. Dosage is the sweetness adjustment, liqueur d'expédition is the dosage mixture, and méthode traditionelle is the overall method."
+            },
+            {
+              "question_number": 219,
+              "question_text": "Base wines for sparkling wine are usually a blend from different:",
+              "options": {
+                "a": "Grape varieties",
+                "b": "Villages",
+                "c": "Vineyards",
+                "d": "All of the above"
+              },
+              "correct_answer": "d",
+              "reasoning": "Base wines for sparkling wine production are usually blended from different grape varieties (Chardonnay, Pinot Noir, Pinot Meunier in Champagne), different villages, and different vineyards to achieve consistency and complexity. This blending skill is considered the key art of sparkling wine production."
+            },
+            {
+              "question_number": 220,
+              "question_text": "The term ‘brut’ refers to a sparkling wine that is:",
+              "options": {
+                "a": "A blend of different vintages",
+                "b": "Lightly-sparkling",
+                "c": "Dry",
+                "d": "Medium-sweet"
+              },
+              "correct_answer": "c",
+              "reasoning": "Brut is the most common sweetness term for sparkling wine and indicates a dry style (less than 12g/L residual sugar). Despite meaning 'raw' or 'rough' in French, it has become synonymous with dry sparkling wine. It does not refer to blending, sparkle level, or medium-sweetness."
+            },
+            {
+              "question_number": 221,
+              "question_text": "Which of the following is not a traditional method sparkling wine?",
+              "options": {
+                "a": "Cava",
+                "b": "Champagne",
+                "c": "Méthode Cap Classique",
+                "d": "Prosecco"
+              },
+              "correct_answer": "d",
+              "reasoning": "Prosecco is made using the tank (Charmat) method, not the traditional method. Champagne, Cava, and Méthode Cap Classique (South Africa) are all produced using the traditional method where the second fermentation takes place in the individual bottle."
+            },
+            {
+              "question_number": 222,
+              "question_text": "Which of the following is not a grape of Champagne?",
+              "options": {
+                "a": "Chardonnay",
+                "b": "Pinot Gris",
+                "c": "Pinot Meunier",
+                "d": "Pinot Noir"
+              },
+              "correct_answer": "b",
+              "reasoning": "Pinot Gris is not one of the three principal Champagne grape varieties that WSET Level 2 focuses on. The three main grapes are Chardonnay, Pinot Noir, and Pinot Meunier. While Pinot Gris is technically one of seven permitted varieties in Champagne, it is rarely used and not part of the L2 syllabus."
+            },
+            {
+              "question_number": 223,
+              "question_text": "Due to the very cool climate, most base wines in Champagne are:",
+              "options": {
+                "a": "Low alcohol and high acidity",
+                "b": "Low acidity and high alcohol",
+                "c": "Low alcohol and low acidity",
+                "d": "High alcohol and high acidity"
+              },
+              "correct_answer": "a",
+              "reasoning": "Champagne's very cool, northerly climate produces base wines with naturally low alcohol and high acidity. These characteristics are actually ideal for sparkling wine — the low alcohol leaves room for the slight increase during second fermentation, and the high acidity provides freshness and aging potential."
+            },
+            {
+              "question_number": 224,
+              "question_text": "What is the minimum legal period for aging non-vintage Champagne on its lees?",
+              "options": {
+                "a": "6 months",
+                "b": "12 months",
+                "c": "24 months",
+                "d": "36 months"
+              },
+              "correct_answer": "b",
+              "reasoning": "Non-vintage Champagne must undergo a minimum of 15 months total aging, of which at least 12 months must be on the lees. The minimum legal lees-aging period is therefore 12 months. Vintage Champagne requires a minimum of 36 months total aging. Many quality producers far exceed these legal minimums."
+            },
+            {
+              "question_number": 225,
+              "question_text": "A Vintage Champagne is a blend of grapes harvested in different years.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "b",
+              "reasoning": "A Vintage (Vintage/Millésimé) Champagne is made from grapes of a single, declared year — not a blend of different vintages. Non-vintage (NV) Champagne is blended from multiple years for consistency. Vintage Champagne is only produced in exceptional years."
+            },
+            {
+              "question_number": 226,
+              "question_text": "A sparkling wine labelled as Demi-sec is dryer than one labelled as Brut.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "b",
+              "reasoning": "Demi-sec ('half-dry') is actually sweeter than Brut, not drier. On the Champagne sweetness scale, Brut has less than 12g/L residual sugar, while Demi-sec has 32-50g/L. The French naming is counterintuitive — demi-sec sounds like it should be drier, but it's a medium-sweet style."
+            },
+            {
+              "question_number": 227,
+              "question_text": "Cava refers to:",
+              "options": {
+                "a": "A tank-fermented sparkling wine from Italy",
+                "b": "A tank-fermented sparkling wine from Spain",
+                "c": "A bottle-fermented sparkling wine from Italy",
+                "d": "A bottle-fermented sparkling wine from Spain"
+              },
+              "correct_answer": "d",
+              "reasoning": "Cava is a bottle-fermented (traditional method) sparkling wine from Spain. Most Cava comes from the Penedès region in Catalonia. It uses indigenous Spanish grape varieties (Macabeo, Xarel·lo, Parellada) and follows the same production method as Champagne."
+            },
+            {
+              "question_number": 228,
+              "question_text": "Which pair of French grapes are occasionally used in the production of Cava?",
+              "options": {
+                "a": "Chardonnay and Pinot Noir",
+                "b": "Chenin Blanc and Sémillon",
+                "c": "Gewurztraminer and Viognier",
+                "d": "Cabernet Sauvignon and Merlot"
+              },
+              "correct_answer": "a",
+              "reasoning": "Chardonnay and Pinot Noir, the classic Champagne varieties, are occasionally used in Cava production alongside the traditional Spanish grape varieties (Macabeo, Xarel·lo, Parellada). Their inclusion is relatively recent and adds complexity to some premium Cava bottlings."
+            },
+            {
+              "question_number": 229,
+              "question_text": "Which grape variety is often used with Champagne varieties in South Africa?",
+              "options": {
+                "a": "Chenin Blanc",
+                "b": "Pinot Gris",
+                "c": "Sauvignon Blanc",
+                "d": "Semillon"
+              },
+              "correct_answer": "a",
+              "reasoning": "Chenin Blanc is often blended with Champagne grape varieties (Chardonnay, Pinot Noir) in South Africa's Méthode Cap Classique sparkling wines. Chenin Blanc is South Africa's most planted white grape and adds local character and bright acidity to these traditional-method sparklers."
+            },
+            {
+              "question_number": 230,
+              "question_text": "Which grape variety is popular in tank-fermented sparkling wines in such regions as California and Australia?",
+              "options": {
+                "a": "Chardonnay",
+                "b": "Chenin Blanc",
+                "c": "Muscat",
+                "d": "Pinot Noir"
+              },
+              "correct_answer": "c",
+              "reasoning": "Muscat is popular for tank-fermented sparkling wines in regions like California and Australia, following the model of Italian Asti. Muscat's intensely grapey, floral aromatics are well-preserved by the tank method's cool, quick fermentation. Chardonnay and Pinot Noir are typically used for traditional-method wines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_title": "Chapter 25 – Sherry & Port",
+      "chapters": [
+        {
+          "chapter_title": "Chapter 25 – Sherry & Port",
+          "questions": [
+            {
+              "question_number": 231,
+              "question_text": "Which of the following do Sherry and Port have in common?",
+              "options": {
+                "a": "They are both fortified",
+                "b": "They are both fortified and always sweet",
+                "c": "They are both fortified and from Spain",
+                "d": "They are both fortified, always sweet, and always red"
+              },
+              "correct_answer": "a",
+              "reasoning": "The only factor Sherry and Port share is that they are both fortified wines — strengthened with the addition of grape spirit. Sherry is from Spain while Port is from Portugal. Sherry can be dry or sweet while Port is always sweet. Sherry is made from white grapes while Port is predominantly red."
+            },
+            {
+              "question_number": 232,
+              "question_text": "Sherry is produced in and around which Spanish town?",
+              "options": {
+                "a": "Catalunya",
+                "b": "Douro Valley",
+                "c": "Jerez de la Frontera",
+                "d": "Rioja"
+              },
+              "correct_answer": "c",
+              "reasoning": "Sherry is produced in and around Jerez de la Frontera in southern Spain's Andalucía region. The 'Sherry Triangle' also includes the towns of Sanlúcar de Barrameda and El Puerto de Santa María. Catalunya and Rioja are other Spanish wine regions, and the Douro Valley is in Portugal (where Port is made)."
+            },
+            {
+              "question_number": 233,
+              "question_text": "Which of the following best describes the sweetness level of Sherry?",
+              "options": {
+                "a": "Dry",
+                "b": "Medium",
+                "c": "Sweet",
+                "d": "All of the above"
+              },
+              "correct_answer": "d",
+              "reasoning": "Sherry comes in all sweetness levels: dry (Fino, Manzanilla, Amontillado, Oloroso), medium (Medium), and sweet (Cream, Pedro Ximénez). This range makes Sherry one of the most versatile fortified wine styles. The base wine from Palomino is always dry; sweetness is added later."
+            },
+            {
+              "question_number": 234,
+              "question_text": "The local white grape responsible for Sherry production is:",
+              "options": {
+                "a": "Albariño",
+                "b": "Flor",
+                "c": "Palomino",
+                "d": "Tempranillo"
+              },
+              "correct_answer": "c",
+              "reasoning": "Palomino is the primary grape for Sherry production. It is a neutral-flavoured white grape well-suited to the Solera aging system. Albariño is from Rías Baixas, Tempranillo is a red grape, and Flor is not a grape — it's the protective layer of yeast that forms on biological Sherries."
+            },
+            {
+              "question_number": 235,
+              "question_text": "What is the name of the aging technique responsible for producing Sherry?",
+              "options": {
+                "a": "Gran Reserva",
+                "b": "Malolactic Conversion",
+                "c": "Solera System",
+                "d": "Traditional Method"
+              },
+              "correct_answer": "c",
+              "reasoning": "The Solera system is the fractional blending and aging technique used for Sherry production. Barrels are stacked in rows (criaderas), with the oldest wine at the bottom. Wine for bottling is drawn from the bottom row and replenished from younger rows above, ensuring consistency across years."
+            },
+            {
+              "question_number": 236,
+              "question_text": "Which style of sherry does not show oxidative characters of walnuts and caramel?",
+              "options": {
+                "a": "Amontillado",
+                "b": "Cream",
+                "c": "Fino",
+                "d": "Oloroso"
+              },
+              "correct_answer": "c",
+              "reasoning": "Fino Sherry ages entirely under flor (a protective layer of yeast), which prevents oxidation. This produces a pale, fresh, yeasty/almondy style without the oxidative walnut and caramel notes found in Amontillado, Oloroso, and Cream Sherries, which all undergo oxidative aging."
+            },
+            {
+              "question_number": 237,
+              "question_text": "What role does flor play in Sherry?",
+              "options": {
+                "a": "It is a type of white, chalky soil unique to the region",
+                "b": "It is a type of grape that is neutral in flavour",
+                "c": "It is an aging process that allows for blending from many different vintages",
+                "d": "It is a type of yeast that forms a protective layer on the wine"
+              },
+              "correct_answer": "d",
+              "reasoning": "Flor is a type of yeast (Saccharomyces) that forms a protective film on the surface of the wine in partially filled barrels. It prevents oxygen contact, consumes alcohol and glycerol, and adds distinctive almond and bread dough flavours. It is not a soil type, grape, or aging process."
+            },
+            {
+              "question_number": 238,
+              "question_text": "Which of the following styles of Sherry is dry?",
+              "options": {
+                "a": "Pale Cream",
+                "b": "Medium",
+                "c": "PX",
+                "d": "None of the above"
+              },
+              "correct_answer": "d",
+              "reasoning": "None of the listed styles — Pale Cream, Medium, or PX (Pedro Ximénez) — are dry. They all contain added sweetness. The dry styles of Sherry are Fino, Manzanilla, Amontillado, Palo Cortado, and Oloroso (though Oloroso can also be sweetened)."
+            },
+            {
+              "question_number": 239,
+              "question_text": "Which style of Sherry is refortified to 17% partway through the aging process?",
+              "options": {
+                "a": "Amontillado",
+                "b": "Fino",
+                "c": "Pale Cream",
+                "d": "Pedro Ximénez"
+              },
+              "correct_answer": "a",
+              "reasoning": "Amontillado Sherry begins aging under flor like Fino, but is then fortified to a higher level (above 15.5%), which kills the flor yeast. It then continues aging oxidatively, combining the yeasty character of biological aging with the nutty complexity of oxidative aging. This dual aging gives Amontillado its unique character."
+            },
+            {
+              "question_number": 240,
+              "question_text": "Which style of Sherry is both the name of a grape and a sweet, sun-dried wine?",
+              "options": {
+                "a": "Amontillado",
+                "b": "Oloroso",
+                "c": "Palomino",
+                "d": "Pedro Ximénez"
+              },
+              "correct_answer": "d",
+              "reasoning": "Pedro Ximénez (PX) is both the name of a grape variety and a style of intensely sweet Sherry. PX grapes are sun-dried (like raisins) to concentrate sugars before pressing and fermentation. The resulting wine is extremely sweet, dark, and viscous with flavours of raisins, fig, and caramel."
+            },
+            {
+              "question_number": 241,
+              "question_text": "How does Port become a sweet wine?",
+              "options": {
+                "a": "Fermentation is halted with the addition of alcohol",
+                "b": "Noble rot affects ripe grapes on the vines",
+                "c": "Red grapes are dried on straw mats to concentrate sugars",
+                "d": "Unfermented grape juice is added to the final wine"
+              },
+              "correct_answer": "a",
+              "reasoning": "Port becomes sweet because fermentation is halted partway through by adding grape spirit (aguardente at 77% ABV). This kills the yeast before all sugar has been converted to alcohol, leaving significant residual sugar. This is fundamentally different from noble rot, dried grapes, or added juice methods."
+            },
+            {
+              "question_number": 242,
+              "question_text": "Which style of Port is the most basic red?",
+              "options": {
+                "a": "LBV",
+                "b": "Tawny",
+                "c": "Ruby",
+                "d": "Vintage"
+              },
+              "correct_answer": "c",
+              "reasoning": "Ruby Port is the most basic red Port style. It is a blend of young wines aged for a short time in large vessels to preserve its bright, fruity character. It is the least expensive and most widely available style. LBV, Tawny, and Vintage are all more premium categories."
+            },
+            {
+              "question_number": 243,
+              "question_text": "Which style of Port will have oxidative characters of walnut and caramel?",
+              "options": {
+                "a": "Reserve Ruby",
+                "b": "Vintage",
+                "c": "LBV",
+                "d": "Tawny"
+              },
+              "correct_answer": "d",
+              "reasoning": "Tawny Port develops oxidative character (walnut, caramel, dried fruit, butterscotch) through extended aging in small oak barrels (pipes). The oxygen exposure through the wood gradually changes the colour from ruby to tawny and develops these complex nutty, caramelised flavours. Ruby-style Ports retain their fresh fruity character."
+            },
+            {
+              "question_number": 244,
+              "question_text": "Which style of Port is from a single year?",
+              "options": {
+                "a": "20-Year Tawny",
+                "b": "LBV",
+                "c": "Ruby",
+                "d": "Reserve Ruby"
+              },
+              "correct_answer": "b",
+              "reasoning": "LBV (Late Bottled Vintage) Port is from a single year, bottled between 4 and 6 years after the vintage. It is the most accessible single-vintage Port style. Ruby, Reserve Ruby, and aged Tawny Ports are all blends from multiple years."
+            },
+            {
+              "question_number": 245,
+              "question_text": "Vintage Port is only produced in exceptional years.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "a",
+              "reasoning": "Vintage Port (also called Vintage or Vintage Declared Port) is only produced in years declared exceptional by individual Port houses — typically 3-4 times per decade. It represents the finest expression of a single harvest and requires extensive bottle aging to reach its potential."
+            },
+            {
+              "question_number": 246,
+              "question_text": "A 20-Year Tawny indicates a wine that:",
+              "options": {
+                "a": "Has matured in a Solera for an average of 20 years",
+                "b": "Has matured in barrels for an average of 20 years",
+                "c": "Is made from grapes harvested at least 20 years ago",
+                "d": "Has the potential to age for 20 years"
+              },
+              "correct_answer": "b",
+              "reasoning": "A 20-Year Tawny indicates a Port that has been matured in small barrels for an average of approximately 20 years. The number is an indication of style and average age, not an exact requirement. The extended barrel aging develops the tawny colour and complex oxidative character."
+            },
+            {
+              "question_number": 247,
+              "question_text": "Port is a sweet fortified wine from:",
+              "options": {
+                "a": "Jerez de la Frontera in Spain",
+                "b": "Northeastern Italy",
+                "c": "The Southern Rhône in France",
+                "d": "The Upper Douro in Portugal"
+              },
+              "correct_answer": "d",
+              "reasoning": "Port is produced in the Upper Douro Valley in northern Portugal. The vineyards are planted on steep, terraced hillsides along the Douro River. The wines are fortified and traditionally shipped to Vila Nova de Gaia (near Porto) for aging and bottling. Jerez is where Sherry is made."
+            },
+            {
+              "question_number": 248,
+              "question_text": "Which style of Port must be decanted?",
+              "options": {
+                "a": "Reserve Ruby",
+                "b": "Vintage",
+                "c": "LBV",
+                "d": "40-year Tawny"
+              },
+              "correct_answer": "b",
+              "reasoning": "Vintage Port (also known as Vintage or Vintage Declared Port) must be decanted because it throws significant sediment during its long bottle aging (typically 20-40+ years). The sediment would make the wine cloudy and gritty. Reserve Ruby, LBV (usually filtered), and aged Tawny don't typically require decanting."
+            },
+            {
+              "question_number": 249,
+              "question_text": "Which of the following is not typical of Tawny Ports?",
+              "options": {
+                "a": "The wine is aged in small barrels",
+                "b": "The wine has oxidative characters",
+                "c": "The wine comes from a single declared vintage",
+                "d": "The wine is tawny in colour"
+              },
+              "correct_answer": "c",
+              "reasoning": "Tawny Ports are typically blends from multiple years, not single vintage wines. They are aged in small barrels (developing oxidative character), are tawny in colour (from oxidation), and show oxidative characters. Single vintage designation is a characteristic of Vintage Port and LBV, not Tawny."
+            },
+            {
+              "question_number": 250,
+              "question_text": "Port is sweetened with the addition of sweet wines made by sun-drying.",
+              "options": {
+                "a": "True",
+                "b": "False"
+              },
+              "correct_answer": "b",
+              "reasoning": "Port's sweetness comes from halting fermentation with grape spirit, leaving natural residual grape sugar — not from adding sun-dried sweet wines. Sun-drying is associated with Pedro Ximénez Sherry. The fortification process itself is what preserves the unfermented sugar in Port."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

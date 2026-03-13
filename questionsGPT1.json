@@ -1,0 +1,126 @@
+{
+  "source": "ChatGPT",
+  "exam": "WSET Level 2",
+  "sections": [
+    {
+      "section_title": "Wine Grapes and Their Characteristics",
+      "chapters": [
+        {
+          "chapter_title": "ChatGPT 1 – Understanding Wine Grapes and Their Characteristics",
+          "questions": [
+            {
+              "question_number": 1,
+              "question_text": "What does 'tannin' primarily contribute to in red wines?",
+              "options": {
+                "a": "Sweetness",
+                "b": "Acidity",
+                "c": "Body and structure",
+                "d": "Aroma"
+              },
+              "correct_answer": "c"
+            },
+            {
+              "question_number": 2,
+              "question_text": "Which grape variety is known for high acidity and is primarily grown in cooler climates?",
+              "options": {
+                "a": "Cabernet Sauvignon",
+                "b": "Merlot",
+                "c": "Riesling",
+                "d": "Shiraz"
+              },
+              "correct_answer": "c"
+            },
+            {
+              "question_number": 3,
+              "question_text": "Which factor most influences the tannin level in a wine?",
+              "options": {
+                "a": "The age of the wine",
+                "b": "The fermentation temperature",
+                "c": "The grape variety",
+                "d": "The sweetness level"
+              },
+              "correct_answer": "c"
+            },
+            {
+              "question_number": 4,
+              "question_text": "What characteristic is typical of wines made from the Pinot Noir grape?",
+              "options": {
+                "a": "High tannins",
+                "b": "Low acidity",
+                "c": "Light body",
+                "d": "High sweetness"
+              },
+              "correct_answer": "c"
+            },
+            {
+              "question_number": 5,
+              "question_text": "Which grape variety is most associated with the Bordeaux region of France?",
+              "options": {
+                "a": "Chardonnay",
+                "b": "Cabernet Sauvignon",
+                "c": "Zinfandel",
+                "d": "Gewurztraminer"
+              },
+              "correct_answer": "b"
+            },
+            {
+              "question_number": 6,
+              "question_text": "In terms of acidity, how are cooler climate wines typically characterized?",
+              "options": {
+                "a": "Lower acidity",
+                "b": "Higher acidity",
+                "c": "Balanced acidity",
+                "d": "No impact on acidity"
+              },
+              "correct_answer": "b"
+            },
+            {
+              "question_number": 7,
+              "question_text": "What role does malolactic fermentation play in winemaking?",
+              "options": {
+                "a": "Converts sugars to alcohol",
+                "b": "Softens acidity by converting malic acid to lactic acid",
+                "c": "Increases the tannin content",
+                "d": "Enhances the wine's sweetness"
+              },
+              "correct_answer": "b"
+            },
+            {
+              "question_number": 8,
+              "question_text": "Sangiovese, a grape known for its high acidity and tannins, is most commonly associated with which region?",
+              "options": {
+                "a": "Burgundy",
+                "b": "Napa Valley",
+                "c": "Tuscany",
+                "d": "Rioja"
+              },
+              "correct_answer": "c"
+            },
+            {
+              "question_number": 9,
+              "question_text": "Which grape variety is typically used to produce sweet dessert wines due to its ability to retain high levels of sugar and acidity?",
+              "options": {
+                "a": "Syrah",
+                "b": "Sauvignon Blanc",
+                "c": "Riesling",
+                "d": "Merlot"
+              },
+              "correct_answer": "c"
+            },
+            {
+              "question_number": 10,
+              "question_text": "Which of the following is not a primary factor in determining the levels of tannin in wine?",
+              "options": {
+                "a": "The grape variety",
+                "b": "The age of the vines",
+                "c": "The length of the fermentation process",
+                "d": "The type of yeast used in fermentation"
+              },
+              "correct_answer": "d"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
